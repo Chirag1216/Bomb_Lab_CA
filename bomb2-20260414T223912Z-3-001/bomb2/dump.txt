@@ -1,0 +1,1884 @@
+
+bomb:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+0000000000001000 <_init>:
+    1000:	f3 0f 1e fa          	endbr64
+    1004:	48 83 ec 08          	sub    $0x8,%rsp
+    1008:	48 8b 05 d9 3f 00 00 	mov    0x3fd9(%rip),%rax        # 4fe8 <__gmon_start__>
+    100f:	48 85 c0             	test   %rax,%rax
+    1012:	74 02                	je     1016 <_init+0x16>
+    1014:	ff d0                	call   *%rax
+    1016:	48 83 c4 08          	add    $0x8,%rsp
+    101a:	c3                   	ret
+
+Disassembly of section .plt:
+
+0000000000001020 <.plt>:
+    1020:	ff 35 da 3e 00 00    	push   0x3eda(%rip)        # 4f00 <_GLOBAL_OFFSET_TABLE_+0x8>
+    1026:	f2 ff 25 db 3e 00 00 	bnd jmp *0x3edb(%rip)        # 4f08 <_GLOBAL_OFFSET_TABLE_+0x10>
+    102d:	0f 1f 00             	nopl   (%rax)
+    1030:	f3 0f 1e fa          	endbr64
+    1034:	68 00 00 00 00       	push   $0x0
+    1039:	f2 e9 e1 ff ff ff    	bnd jmp 1020 <.plt>
+    103f:	90                   	nop
+    1040:	f3 0f 1e fa          	endbr64
+    1044:	68 01 00 00 00       	push   $0x1
+    1049:	f2 e9 d1 ff ff ff    	bnd jmp 1020 <.plt>
+    104f:	90                   	nop
+    1050:	f3 0f 1e fa          	endbr64
+    1054:	68 02 00 00 00       	push   $0x2
+    1059:	f2 e9 c1 ff ff ff    	bnd jmp 1020 <.plt>
+    105f:	90                   	nop
+    1060:	f3 0f 1e fa          	endbr64
+    1064:	68 03 00 00 00       	push   $0x3
+    1069:	f2 e9 b1 ff ff ff    	bnd jmp 1020 <.plt>
+    106f:	90                   	nop
+    1070:	f3 0f 1e fa          	endbr64
+    1074:	68 04 00 00 00       	push   $0x4
+    1079:	f2 e9 a1 ff ff ff    	bnd jmp 1020 <.plt>
+    107f:	90                   	nop
+    1080:	f3 0f 1e fa          	endbr64
+    1084:	68 05 00 00 00       	push   $0x5
+    1089:	f2 e9 91 ff ff ff    	bnd jmp 1020 <.plt>
+    108f:	90                   	nop
+    1090:	f3 0f 1e fa          	endbr64
+    1094:	68 06 00 00 00       	push   $0x6
+    1099:	f2 e9 81 ff ff ff    	bnd jmp 1020 <.plt>
+    109f:	90                   	nop
+    10a0:	f3 0f 1e fa          	endbr64
+    10a4:	68 07 00 00 00       	push   $0x7
+    10a9:	f2 e9 71 ff ff ff    	bnd jmp 1020 <.plt>
+    10af:	90                   	nop
+    10b0:	f3 0f 1e fa          	endbr64
+    10b4:	68 08 00 00 00       	push   $0x8
+    10b9:	f2 e9 61 ff ff ff    	bnd jmp 1020 <.plt>
+    10bf:	90                   	nop
+    10c0:	f3 0f 1e fa          	endbr64
+    10c4:	68 09 00 00 00       	push   $0x9
+    10c9:	f2 e9 51 ff ff ff    	bnd jmp 1020 <.plt>
+    10cf:	90                   	nop
+    10d0:	f3 0f 1e fa          	endbr64
+    10d4:	68 0a 00 00 00       	push   $0xa
+    10d9:	f2 e9 41 ff ff ff    	bnd jmp 1020 <.plt>
+    10df:	90                   	nop
+    10e0:	f3 0f 1e fa          	endbr64
+    10e4:	68 0b 00 00 00       	push   $0xb
+    10e9:	f2 e9 31 ff ff ff    	bnd jmp 1020 <.plt>
+    10ef:	90                   	nop
+    10f0:	f3 0f 1e fa          	endbr64
+    10f4:	68 0c 00 00 00       	push   $0xc
+    10f9:	f2 e9 21 ff ff ff    	bnd jmp 1020 <.plt>
+    10ff:	90                   	nop
+    1100:	f3 0f 1e fa          	endbr64
+    1104:	68 0d 00 00 00       	push   $0xd
+    1109:	f2 e9 11 ff ff ff    	bnd jmp 1020 <.plt>
+    110f:	90                   	nop
+    1110:	f3 0f 1e fa          	endbr64
+    1114:	68 0e 00 00 00       	push   $0xe
+    1119:	f2 e9 01 ff ff ff    	bnd jmp 1020 <.plt>
+    111f:	90                   	nop
+    1120:	f3 0f 1e fa          	endbr64
+    1124:	68 0f 00 00 00       	push   $0xf
+    1129:	f2 e9 f1 fe ff ff    	bnd jmp 1020 <.plt>
+    112f:	90                   	nop
+    1130:	f3 0f 1e fa          	endbr64
+    1134:	68 10 00 00 00       	push   $0x10
+    1139:	f2 e9 e1 fe ff ff    	bnd jmp 1020 <.plt>
+    113f:	90                   	nop
+    1140:	f3 0f 1e fa          	endbr64
+    1144:	68 11 00 00 00       	push   $0x11
+    1149:	f2 e9 d1 fe ff ff    	bnd jmp 1020 <.plt>
+    114f:	90                   	nop
+    1150:	f3 0f 1e fa          	endbr64
+    1154:	68 12 00 00 00       	push   $0x12
+    1159:	f2 e9 c1 fe ff ff    	bnd jmp 1020 <.plt>
+    115f:	90                   	nop
+    1160:	f3 0f 1e fa          	endbr64
+    1164:	68 13 00 00 00       	push   $0x13
+    1169:	f2 e9 b1 fe ff ff    	bnd jmp 1020 <.plt>
+    116f:	90                   	nop
+    1170:	f3 0f 1e fa          	endbr64
+    1174:	68 14 00 00 00       	push   $0x14
+    1179:	f2 e9 a1 fe ff ff    	bnd jmp 1020 <.plt>
+    117f:	90                   	nop
+    1180:	f3 0f 1e fa          	endbr64
+    1184:	68 15 00 00 00       	push   $0x15
+    1189:	f2 e9 91 fe ff ff    	bnd jmp 1020 <.plt>
+    118f:	90                   	nop
+    1190:	f3 0f 1e fa          	endbr64
+    1194:	68 16 00 00 00       	push   $0x16
+    1199:	f2 e9 81 fe ff ff    	bnd jmp 1020 <.plt>
+    119f:	90                   	nop
+    11a0:	f3 0f 1e fa          	endbr64
+    11a4:	68 17 00 00 00       	push   $0x17
+    11a9:	f2 e9 71 fe ff ff    	bnd jmp 1020 <.plt>
+    11af:	90                   	nop
+    11b0:	f3 0f 1e fa          	endbr64
+    11b4:	68 18 00 00 00       	push   $0x18
+    11b9:	f2 e9 61 fe ff ff    	bnd jmp 1020 <.plt>
+    11bf:	90                   	nop
+
+Disassembly of section .plt.got:
+
+00000000000011c0 <__cxa_finalize@plt>:
+    11c0:	f3 0f 1e fa          	endbr64
+    11c4:	f2 ff 25 2d 3e 00 00 	bnd jmp *0x3e2d(%rip)        # 4ff8 <__cxa_finalize@GLIBC_2.2.5>
+    11cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+Disassembly of section .plt.sec:
+
+00000000000011d0 <getenv@plt>:
+    11d0:	f3 0f 1e fa          	endbr64
+    11d4:	f2 ff 25 35 3d 00 00 	bnd jmp *0x3d35(%rip)        # 4f10 <getenv@GLIBC_2.2.5>
+    11db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+00000000000011e0 <__errno_location@plt>:
+    11e0:	f3 0f 1e fa          	endbr64
+    11e4:	f2 ff 25 2d 3d 00 00 	bnd jmp *0x3d2d(%rip)        # 4f18 <__errno_location@GLIBC_2.2.5>
+    11eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+00000000000011f0 <strcpy@plt>:
+    11f0:	f3 0f 1e fa          	endbr64
+    11f4:	f2 ff 25 25 3d 00 00 	bnd jmp *0x3d25(%rip)        # 4f20 <strcpy@GLIBC_2.2.5>
+    11fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001200 <puts@plt>:
+    1200:	f3 0f 1e fa          	endbr64
+    1204:	f2 ff 25 1d 3d 00 00 	bnd jmp *0x3d1d(%rip)        # 4f28 <puts@GLIBC_2.2.5>
+    120b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001210 <write@plt>:
+    1210:	f3 0f 1e fa          	endbr64
+    1214:	f2 ff 25 15 3d 00 00 	bnd jmp *0x3d15(%rip)        # 4f30 <write@GLIBC_2.2.5>
+    121b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001220 <__stack_chk_fail@plt>:
+    1220:	f3 0f 1e fa          	endbr64
+    1224:	f2 ff 25 0d 3d 00 00 	bnd jmp *0x3d0d(%rip)        # 4f38 <__stack_chk_fail@GLIBC_2.4>
+    122b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001230 <alarm@plt>:
+    1230:	f3 0f 1e fa          	endbr64
+    1234:	f2 ff 25 05 3d 00 00 	bnd jmp *0x3d05(%rip)        # 4f40 <alarm@GLIBC_2.2.5>
+    123b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001240 <close@plt>:
+    1240:	f3 0f 1e fa          	endbr64
+    1244:	f2 ff 25 fd 3c 00 00 	bnd jmp *0x3cfd(%rip)        # 4f48 <close@GLIBC_2.2.5>
+    124b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001250 <read@plt>:
+    1250:	f3 0f 1e fa          	endbr64
+    1254:	f2 ff 25 f5 3c 00 00 	bnd jmp *0x3cf5(%rip)        # 4f50 <read@GLIBC_2.2.5>
+    125b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001260 <fgets@plt>:
+    1260:	f3 0f 1e fa          	endbr64
+    1264:	f2 ff 25 ed 3c 00 00 	bnd jmp *0x3ced(%rip)        # 4f58 <fgets@GLIBC_2.2.5>
+    126b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001270 <signal@plt>:
+    1270:	f3 0f 1e fa          	endbr64
+    1274:	f2 ff 25 e5 3c 00 00 	bnd jmp *0x3ce5(%rip)        # 4f60 <signal@GLIBC_2.2.5>
+    127b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001280 <gethostbyname@plt>:
+    1280:	f3 0f 1e fa          	endbr64
+    1284:	f2 ff 25 dd 3c 00 00 	bnd jmp *0x3cdd(%rip)        # 4f68 <gethostbyname@GLIBC_2.2.5>
+    128b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001290 <__memmove_chk@plt>:
+    1290:	f3 0f 1e fa          	endbr64
+    1294:	f2 ff 25 d5 3c 00 00 	bnd jmp *0x3cd5(%rip)        # 4f70 <__memmove_chk@GLIBC_2.3.4>
+    129b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+00000000000012a0 <strtol@plt>:
+    12a0:	f3 0f 1e fa          	endbr64
+    12a4:	f2 ff 25 cd 3c 00 00 	bnd jmp *0x3ccd(%rip)        # 4f78 <strtol@GLIBC_2.2.5>
+    12ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+00000000000012b0 <fflush@plt>:
+    12b0:	f3 0f 1e fa          	endbr64
+    12b4:	f2 ff 25 c5 3c 00 00 	bnd jmp *0x3cc5(%rip)        # 4f80 <fflush@GLIBC_2.2.5>
+    12bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+00000000000012c0 <__isoc99_sscanf@plt>:
+    12c0:	f3 0f 1e fa          	endbr64
+    12c4:	f2 ff 25 bd 3c 00 00 	bnd jmp *0x3cbd(%rip)        # 4f88 <__isoc99_sscanf@GLIBC_2.7>
+    12cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+00000000000012d0 <__printf_chk@plt>:
+    12d0:	f3 0f 1e fa          	endbr64
+    12d4:	f2 ff 25 b5 3c 00 00 	bnd jmp *0x3cb5(%rip)        # 4f90 <__printf_chk@GLIBC_2.3.4>
+    12db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+00000000000012e0 <fopen@plt>:
+    12e0:	f3 0f 1e fa          	endbr64
+    12e4:	f2 ff 25 ad 3c 00 00 	bnd jmp *0x3cad(%rip)        # 4f98 <fopen@GLIBC_2.2.5>
+    12eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+00000000000012f0 <exit@plt>:
+    12f0:	f3 0f 1e fa          	endbr64
+    12f4:	f2 ff 25 a5 3c 00 00 	bnd jmp *0x3ca5(%rip)        # 4fa0 <exit@GLIBC_2.2.5>
+    12fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001300 <connect@plt>:
+    1300:	f3 0f 1e fa          	endbr64
+    1304:	f2 ff 25 9d 3c 00 00 	bnd jmp *0x3c9d(%rip)        # 4fa8 <connect@GLIBC_2.2.5>
+    130b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001310 <__fprintf_chk@plt>:
+    1310:	f3 0f 1e fa          	endbr64
+    1314:	f2 ff 25 95 3c 00 00 	bnd jmp *0x3c95(%rip)        # 4fb0 <__fprintf_chk@GLIBC_2.3.4>
+    131b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001320 <sleep@plt>:
+    1320:	f3 0f 1e fa          	endbr64
+    1324:	f2 ff 25 8d 3c 00 00 	bnd jmp *0x3c8d(%rip)        # 4fb8 <sleep@GLIBC_2.2.5>
+    132b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001330 <__ctype_b_loc@plt>:
+    1330:	f3 0f 1e fa          	endbr64
+    1334:	f2 ff 25 85 3c 00 00 	bnd jmp *0x3c85(%rip)        # 4fc0 <__ctype_b_loc@GLIBC_2.3>
+    133b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001340 <__sprintf_chk@plt>:
+    1340:	f3 0f 1e fa          	endbr64
+    1344:	f2 ff 25 7d 3c 00 00 	bnd jmp *0x3c7d(%rip)        # 4fc8 <__sprintf_chk@GLIBC_2.3.4>
+    134b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001350 <socket@plt>:
+    1350:	f3 0f 1e fa          	endbr64
+    1354:	f2 ff 25 75 3c 00 00 	bnd jmp *0x3c75(%rip)        # 4fd0 <socket@GLIBC_2.2.5>
+    135b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+Disassembly of section .text:
+
+0000000000001360 <_start>:
+    1360:	f3 0f 1e fa          	endbr64
+    1364:	31 ed                	xor    %ebp,%ebp
+    1366:	49 89 d1             	mov    %rdx,%r9
+    1369:	5e                   	pop    %rsi
+    136a:	48 89 e2             	mov    %rsp,%rdx
+    136d:	48 83 e4 f0          	and    $0xfffffffffffffff0,%rsp
+    1371:	50                   	push   %rax
+    1372:	54                   	push   %rsp
+    1373:	4c 8d 05 f6 17 00 00 	lea    0x17f6(%rip),%r8        # 2b70 <__libc_csu_fini>
+    137a:	48 8d 0d 7f 17 00 00 	lea    0x177f(%rip),%rcx        # 2b00 <__libc_csu_init>
+    1381:	48 8d 3d c1 00 00 00 	lea    0xc1(%rip),%rdi        # 1449 <main>
+    1388:	ff 15 52 3c 00 00    	call   *0x3c52(%rip)        # 4fe0 <__libc_start_main@GLIBC_2.2.5>
+    138e:	f4                   	hlt
+    138f:	90                   	nop
+
+0000000000001390 <deregister_tm_clones>:
+    1390:	48 8d 3d c9 42 00 00 	lea    0x42c9(%rip),%rdi        # 5660 <stdout@GLIBC_2.2.5>
+    1397:	48 8d 05 c2 42 00 00 	lea    0x42c2(%rip),%rax        # 5660 <stdout@GLIBC_2.2.5>
+    139e:	48 39 f8             	cmp    %rdi,%rax
+    13a1:	74 15                	je     13b8 <deregister_tm_clones+0x28>
+    13a3:	48 8b 05 2e 3c 00 00 	mov    0x3c2e(%rip),%rax        # 4fd8 <_ITM_deregisterTMCloneTable>
+    13aa:	48 85 c0             	test   %rax,%rax
+    13ad:	74 09                	je     13b8 <deregister_tm_clones+0x28>
+    13af:	ff e0                	jmp    *%rax
+    13b1:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    13b8:	c3                   	ret
+    13b9:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+00000000000013c0 <register_tm_clones>:
+    13c0:	48 8d 3d 99 42 00 00 	lea    0x4299(%rip),%rdi        # 5660 <stdout@GLIBC_2.2.5>
+    13c7:	48 8d 35 92 42 00 00 	lea    0x4292(%rip),%rsi        # 5660 <stdout@GLIBC_2.2.5>
+    13ce:	48 29 fe             	sub    %rdi,%rsi
+    13d1:	48 89 f0             	mov    %rsi,%rax
+    13d4:	48 c1 ee 3f          	shr    $0x3f,%rsi
+    13d8:	48 c1 f8 03          	sar    $0x3,%rax
+    13dc:	48 01 c6             	add    %rax,%rsi
+    13df:	48 d1 fe             	sar    $1,%rsi
+    13e2:	74 14                	je     13f8 <register_tm_clones+0x38>
+    13e4:	48 8b 05 05 3c 00 00 	mov    0x3c05(%rip),%rax        # 4ff0 <_ITM_registerTMCloneTable>
+    13eb:	48 85 c0             	test   %rax,%rax
+    13ee:	74 08                	je     13f8 <register_tm_clones+0x38>
+    13f0:	ff e0                	jmp    *%rax
+    13f2:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+    13f8:	c3                   	ret
+    13f9:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001400 <__do_global_dtors_aux>:
+    1400:	f3 0f 1e fa          	endbr64
+    1404:	80 3d 7d 42 00 00 00 	cmpb   $0x0,0x427d(%rip)        # 5688 <completed.8061>
+    140b:	75 2b                	jne    1438 <__do_global_dtors_aux+0x38>
+    140d:	55                   	push   %rbp
+    140e:	48 83 3d e2 3b 00 00 	cmpq   $0x0,0x3be2(%rip)        # 4ff8 <__cxa_finalize@GLIBC_2.2.5>
+    1415:	00 
+    1416:	48 89 e5             	mov    %rsp,%rbp
+    1419:	74 0c                	je     1427 <__do_global_dtors_aux+0x27>
+    141b:	48 8b 3d e6 3b 00 00 	mov    0x3be6(%rip),%rdi        # 5008 <__dso_handle>
+    1422:	e8 99 fd ff ff       	call   11c0 <__cxa_finalize@plt>
+    1427:	e8 64 ff ff ff       	call   1390 <deregister_tm_clones>
+    142c:	c6 05 55 42 00 00 01 	movb   $0x1,0x4255(%rip)        # 5688 <completed.8061>
+    1433:	5d                   	pop    %rbp
+    1434:	c3                   	ret
+    1435:	0f 1f 00             	nopl   (%rax)
+    1438:	c3                   	ret
+    1439:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001440 <frame_dummy>:
+    1440:	f3 0f 1e fa          	endbr64
+    1444:	e9 77 ff ff ff       	jmp    13c0 <register_tm_clones>
+
+0000000000001449 <main>:
+    1449:	f3 0f 1e fa          	endbr64
+    144d:	53                   	push   %rbx
+    144e:	83 ff 01             	cmp    $0x1,%edi
+    1451:	0f 84 f8 00 00 00    	je     154f <main+0x106>
+    1457:	48 89 f3             	mov    %rsi,%rbx
+    145a:	83 ff 02             	cmp    $0x2,%edi
+    145d:	0f 85 21 01 00 00    	jne    1584 <main+0x13b>
+    1463:	48 8b 7e 08          	mov    0x8(%rsi),%rdi
+    1467:	48 8d 35 96 1b 00 00 	lea    0x1b96(%rip),%rsi        # 3004 <_IO_stdin_used+0x4>
+    146e:	e8 6d fe ff ff       	call   12e0 <fopen@plt>
+    1473:	48 89 05 16 42 00 00 	mov    %rax,0x4216(%rip)        # 5690 <infile>
+    147a:	48 85 c0             	test   %rax,%rax
+    147d:	0f 84 df 00 00 00    	je     1562 <main+0x119>
+    1483:	e8 98 07 00 00       	call   1c20 <initialize_bomb>
+    1488:	48 8d 3d f9 1b 00 00 	lea    0x1bf9(%rip),%rdi        # 3088 <_IO_stdin_used+0x88>
+    148f:	e8 6c fd ff ff       	call   1200 <puts@plt>
+    1494:	48 8d 3d 2d 1c 00 00 	lea    0x1c2d(%rip),%rdi        # 30c8 <_IO_stdin_used+0xc8>
+    149b:	e8 60 fd ff ff       	call   1200 <puts@plt>
+    14a0:	e8 a0 08 00 00       	call   1d45 <read_line>
+    14a5:	48 89 c7             	mov    %rax,%rdi
+    14a8:	e8 fa 00 00 00       	call   15a7 <phase_1>
+    14ad:	e8 db 09 00 00       	call   1e8d <phase_defused>
+    14b2:	48 8d 3d 3f 1c 00 00 	lea    0x1c3f(%rip),%rdi        # 30f8 <_IO_stdin_used+0xf8>
+    14b9:	e8 42 fd ff ff       	call   1200 <puts@plt>
+    14be:	e8 82 08 00 00       	call   1d45 <read_line>
+    14c3:	48 89 c7             	mov    %rax,%rdi
+    14c6:	e8 00 01 00 00       	call   15cb <phase_2>
+    14cb:	e8 bd 09 00 00       	call   1e8d <phase_defused>
+    14d0:	48 8d 3d 66 1b 00 00 	lea    0x1b66(%rip),%rdi        # 303d <_IO_stdin_used+0x3d>
+    14d7:	e8 24 fd ff ff       	call   1200 <puts@plt>
+    14dc:	e8 64 08 00 00       	call   1d45 <read_line>
+    14e1:	48 89 c7             	mov    %rax,%rdi
+    14e4:	e8 56 01 00 00       	call   163f <phase_3>
+    14e9:	e8 9f 09 00 00       	call   1e8d <phase_defused>
+    14ee:	48 8d 3d 66 1b 00 00 	lea    0x1b66(%rip),%rdi        # 305b <_IO_stdin_used+0x5b>
+    14f5:	e8 06 fd ff ff       	call   1200 <puts@plt>
+    14fa:	e8 46 08 00 00       	call   1d45 <read_line>
+    14ff:	48 89 c7             	mov    %rax,%rdi
+    1502:	e8 fa 02 00 00       	call   1801 <phase_4>
+    1507:	e8 81 09 00 00       	call   1e8d <phase_defused>
+    150c:	48 8d 3d 15 1c 00 00 	lea    0x1c15(%rip),%rdi        # 3128 <_IO_stdin_used+0x128>
+    1513:	e8 e8 fc ff ff       	call   1200 <puts@plt>
+    1518:	e8 28 08 00 00       	call   1d45 <read_line>
+    151d:	48 89 c7             	mov    %rax,%rdi
+    1520:	e8 55 03 00 00       	call   187a <phase_5>
+    1525:	e8 63 09 00 00       	call   1e8d <phase_defused>
+    152a:	48 8d 3d 39 1b 00 00 	lea    0x1b39(%rip),%rdi        # 306a <_IO_stdin_used+0x6a>
+    1531:	e8 ca fc ff ff       	call   1200 <puts@plt>
+    1536:	e8 0a 08 00 00       	call   1d45 <read_line>
+    153b:	48 89 c7             	mov    %rax,%rdi
+    153e:	e8 ce 03 00 00       	call   1911 <phase_6>
+    1543:	e8 45 09 00 00       	call   1e8d <phase_defused>
+    1548:	b8 00 00 00 00       	mov    $0x0,%eax
+    154d:	5b                   	pop    %rbx
+    154e:	c3                   	ret
+    154f:	48 8b 05 1a 41 00 00 	mov    0x411a(%rip),%rax        # 5670 <stdin@GLIBC_2.2.5>
+    1556:	48 89 05 33 41 00 00 	mov    %rax,0x4133(%rip)        # 5690 <infile>
+    155d:	e9 21 ff ff ff       	jmp    1483 <main+0x3a>
+    1562:	48 8b 4b 08          	mov    0x8(%rbx),%rcx
+    1566:	48 8b 13             	mov    (%rbx),%rdx
+    1569:	48 8d 35 96 1a 00 00 	lea    0x1a96(%rip),%rsi        # 3006 <_IO_stdin_used+0x6>
+    1570:	bf 01 00 00 00       	mov    $0x1,%edi
+    1575:	e8 56 fd ff ff       	call   12d0 <__printf_chk@plt>
+    157a:	bf 08 00 00 00       	mov    $0x8,%edi
+    157f:	e8 6c fd ff ff       	call   12f0 <exit@plt>
+    1584:	48 8b 16             	mov    (%rsi),%rdx
+    1587:	48 8d 35 95 1a 00 00 	lea    0x1a95(%rip),%rsi        # 3023 <_IO_stdin_used+0x23>
+    158e:	bf 01 00 00 00       	mov    $0x1,%edi
+    1593:	b8 00 00 00 00       	mov    $0x0,%eax
+    1598:	e8 33 fd ff ff       	call   12d0 <__printf_chk@plt>
+    159d:	bf 08 00 00 00       	mov    $0x8,%edi
+    15a2:	e8 49 fd ff ff       	call   12f0 <exit@plt>
+
+00000000000015a7 <phase_1>:
+    15a7:	f3 0f 1e fa          	endbr64
+    15ab:	48 83 ec 08          	sub    $0x8,%rsp
+    15af:	48 8d 35 9a 1b 00 00 	lea    0x1b9a(%rip),%rsi        # 3150 <_IO_stdin_used+0x150>
+    15b6:	e8 05 06 00 00       	call   1bc0 <strings_not_equal>
+    15bb:	85 c0                	test   %eax,%eax
+    15bd:	75 05                	jne    15c4 <phase_1+0x1d>
+    15bf:	48 83 c4 08          	add    $0x8,%rsp
+    15c3:	c3                   	ret
+    15c4:	e8 0b 07 00 00       	call   1cd4 <explode_bomb>
+    15c9:	eb f4                	jmp    15bf <phase_1+0x18>
+
+00000000000015cb <phase_2>:
+    15cb:	f3 0f 1e fa          	endbr64
+    15cf:	55                   	push   %rbp
+    15d0:	53                   	push   %rbx
+    15d1:	48 83 ec 28          	sub    $0x28,%rsp
+    15d5:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    15dc:	00 00 
+    15de:	48 89 44 24 18       	mov    %rax,0x18(%rsp)
+    15e3:	31 c0                	xor    %eax,%eax
+    15e5:	48 89 e6             	mov    %rsp,%rsi
+    15e8:	e8 13 07 00 00       	call   1d00 <read_six_numbers>
+    15ed:	83 3c 24 00          	cmpl   $0x0,(%rsp)
+    15f1:	75 07                	jne    15fa <phase_2+0x2f>
+    15f3:	83 7c 24 04 01       	cmpl   $0x1,0x4(%rsp)
+    15f8:	74 05                	je     15ff <phase_2+0x34>
+    15fa:	e8 d5 06 00 00       	call   1cd4 <explode_bomb>
+    15ff:	48 89 e3             	mov    %rsp,%rbx
+    1602:	48 8d 6c 24 10       	lea    0x10(%rsp),%rbp
+    1607:	eb 0e                	jmp    1617 <phase_2+0x4c>
+    1609:	e8 c6 06 00 00       	call   1cd4 <explode_bomb>
+    160e:	48 83 c3 04          	add    $0x4,%rbx
+    1612:	48 39 eb             	cmp    %rbp,%rbx
+    1615:	74 0c                	je     1623 <phase_2+0x58>
+    1617:	8b 43 04             	mov    0x4(%rbx),%eax
+    161a:	03 03                	add    (%rbx),%eax
+    161c:	39 43 08             	cmp    %eax,0x8(%rbx)
+    161f:	74 ed                	je     160e <phase_2+0x43>
+    1621:	eb e6                	jmp    1609 <phase_2+0x3e>
+    1623:	48 8b 44 24 18       	mov    0x18(%rsp),%rax
+    1628:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+    162f:	00 00 
+    1631:	75 07                	jne    163a <phase_2+0x6f>
+    1633:	48 83 c4 28          	add    $0x28,%rsp
+    1637:	5b                   	pop    %rbx
+    1638:	5d                   	pop    %rbp
+    1639:	c3                   	ret
+    163a:	e8 e1 fb ff ff       	call   1220 <__stack_chk_fail@plt>
+
+000000000000163f <phase_3>:
+    163f:	f3 0f 1e fa          	endbr64
+    1643:	48 83 ec 28          	sub    $0x28,%rsp
+    1647:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    164e:	00 00 
+    1650:	48 89 44 24 18       	mov    %rax,0x18(%rsp)
+    1655:	31 c0                	xor    %eax,%eax
+    1657:	48 8d 4c 24 0f       	lea    0xf(%rsp),%rcx
+    165c:	48 8d 54 24 10       	lea    0x10(%rsp),%rdx
+    1661:	4c 8d 44 24 14       	lea    0x14(%rsp),%r8
+    1666:	48 8d 35 29 1b 00 00 	lea    0x1b29(%rip),%rsi        # 3196 <_IO_stdin_used+0x196>
+    166d:	e8 4e fc ff ff       	call   12c0 <__isoc99_sscanf@plt>
+    1672:	83 f8 02             	cmp    $0x2,%eax
+    1675:	7e 20                	jle    1697 <phase_3+0x58>
+    1677:	83 7c 24 10 07       	cmpl   $0x7,0x10(%rsp)
+    167c:	0f 87 0d 01 00 00    	ja     178f <phase_3+0x150>
+    1682:	8b 44 24 10          	mov    0x10(%rsp),%eax
+    1686:	48 8d 15 13 1b 00 00 	lea    0x1b13(%rip),%rdx        # 31a0 <_IO_stdin_used+0x1a0>
+    168d:	48 63 04 82          	movslq (%rdx,%rax,4),%rax
+    1691:	48 01 d0             	add    %rdx,%rax
+    1694:	3e ff e0             	notrack jmp *%rax
+    1697:	e8 38 06 00 00       	call   1cd4 <explode_bomb>
+    169c:	eb d9                	jmp    1677 <phase_3+0x38>
+    169e:	b8 65 00 00 00       	mov    $0x65,%eax
+    16a3:	81 7c 24 14 7b 02 00 	cmpl   $0x27b,0x14(%rsp)
+    16aa:	00 
+    16ab:	0f 84 e8 00 00 00    	je     1799 <phase_3+0x15a>
+    16b1:	e8 1e 06 00 00       	call   1cd4 <explode_bomb>
+    16b6:	b8 65 00 00 00       	mov    $0x65,%eax
+    16bb:	e9 d9 00 00 00       	jmp    1799 <phase_3+0x15a>
+    16c0:	b8 6e 00 00 00       	mov    $0x6e,%eax
+    16c5:	81 7c 24 14 b0 00 00 	cmpl   $0xb0,0x14(%rsp)
+    16cc:	00 
+    16cd:	0f 84 c6 00 00 00    	je     1799 <phase_3+0x15a>
+    16d3:	e8 fc 05 00 00       	call   1cd4 <explode_bomb>
+    16d8:	b8 6e 00 00 00       	mov    $0x6e,%eax
+    16dd:	e9 b7 00 00 00       	jmp    1799 <phase_3+0x15a>
+    16e2:	b8 61 00 00 00       	mov    $0x61,%eax
+    16e7:	81 7c 24 14 32 01 00 	cmpl   $0x132,0x14(%rsp)
+    16ee:	00 
+    16ef:	0f 84 a4 00 00 00    	je     1799 <phase_3+0x15a>
+    16f5:	e8 da 05 00 00       	call   1cd4 <explode_bomb>
+    16fa:	b8 61 00 00 00       	mov    $0x61,%eax
+    16ff:	e9 95 00 00 00       	jmp    1799 <phase_3+0x15a>
+    1704:	b8 63 00 00 00       	mov    $0x63,%eax
+    1709:	81 7c 24 14 3b 02 00 	cmpl   $0x23b,0x14(%rsp)
+    1710:	00 
+    1711:	0f 84 82 00 00 00    	je     1799 <phase_3+0x15a>
+    1717:	e8 b8 05 00 00       	call   1cd4 <explode_bomb>
+    171c:	b8 63 00 00 00       	mov    $0x63,%eax
+    1721:	eb 76                	jmp    1799 <phase_3+0x15a>
+    1723:	b8 61 00 00 00       	mov    $0x61,%eax
+    1728:	81 7c 24 14 ad 00 00 	cmpl   $0xad,0x14(%rsp)
+    172f:	00 
+    1730:	74 67                	je     1799 <phase_3+0x15a>
+    1732:	e8 9d 05 00 00       	call   1cd4 <explode_bomb>
+    1737:	b8 61 00 00 00       	mov    $0x61,%eax
+    173c:	eb 5b                	jmp    1799 <phase_3+0x15a>
+    173e:	b8 75 00 00 00       	mov    $0x75,%eax
+    1743:	81 7c 24 14 ac 03 00 	cmpl   $0x3ac,0x14(%rsp)
+    174a:	00 
+    174b:	74 4c                	je     1799 <phase_3+0x15a>
+    174d:	e8 82 05 00 00       	call   1cd4 <explode_bomb>
+    1752:	b8 75 00 00 00       	mov    $0x75,%eax
+    1757:	eb 40                	jmp    1799 <phase_3+0x15a>
+    1759:	b8 73 00 00 00       	mov    $0x73,%eax
+    175e:	81 7c 24 14 7b 02 00 	cmpl   $0x27b,0x14(%rsp)
+    1765:	00 
+    1766:	74 31                	je     1799 <phase_3+0x15a>
+    1768:	e8 67 05 00 00       	call   1cd4 <explode_bomb>
+    176d:	b8 73 00 00 00       	mov    $0x73,%eax
+    1772:	eb 25                	jmp    1799 <phase_3+0x15a>
+    1774:	b8 76 00 00 00       	mov    $0x76,%eax
+    1779:	81 7c 24 14 f9 02 00 	cmpl   $0x2f9,0x14(%rsp)
+    1780:	00 
+    1781:	74 16                	je     1799 <phase_3+0x15a>
+    1783:	e8 4c 05 00 00       	call   1cd4 <explode_bomb>
+    1788:	b8 76 00 00 00       	mov    $0x76,%eax
+    178d:	eb 0a                	jmp    1799 <phase_3+0x15a>
+    178f:	e8 40 05 00 00       	call   1cd4 <explode_bomb>
+    1794:	b8 6e 00 00 00       	mov    $0x6e,%eax
+    1799:	38 44 24 0f          	cmp    %al,0xf(%rsp)
+    179d:	75 15                	jne    17b4 <phase_3+0x175>
+    179f:	48 8b 44 24 18       	mov    0x18(%rsp),%rax
+    17a4:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+    17ab:	00 00 
+    17ad:	75 0c                	jne    17bb <phase_3+0x17c>
+    17af:	48 83 c4 28          	add    $0x28,%rsp
+    17b3:	c3                   	ret
+    17b4:	e8 1b 05 00 00       	call   1cd4 <explode_bomb>
+    17b9:	eb e4                	jmp    179f <phase_3+0x160>
+    17bb:	e8 60 fa ff ff       	call   1220 <__stack_chk_fail@plt>
+
+00000000000017c0 <func4>:
+    17c0:	f3 0f 1e fa          	endbr64
+    17c4:	48 83 ec 08          	sub    $0x8,%rsp
+    17c8:	89 d0                	mov    %edx,%eax
+    17ca:	29 f0                	sub    %esi,%eax
+    17cc:	89 c1                	mov    %eax,%ecx
+    17ce:	c1 e9 1f             	shr    $0x1f,%ecx
+    17d1:	01 c1                	add    %eax,%ecx
+    17d3:	d1 f9                	sar    $1,%ecx
+    17d5:	01 f1                	add    %esi,%ecx
+    17d7:	39 f9                	cmp    %edi,%ecx
+    17d9:	7f 0c                	jg     17e7 <func4+0x27>
+    17db:	b8 00 00 00 00       	mov    $0x0,%eax
+    17e0:	7c 11                	jl     17f3 <func4+0x33>
+    17e2:	48 83 c4 08          	add    $0x8,%rsp
+    17e6:	c3                   	ret
+    17e7:	8d 51 ff             	lea    -0x1(%rcx),%edx
+    17ea:	e8 d1 ff ff ff       	call   17c0 <func4>
+    17ef:	01 c0                	add    %eax,%eax
+    17f1:	eb ef                	jmp    17e2 <func4+0x22>
+    17f3:	8d 71 01             	lea    0x1(%rcx),%esi
+    17f6:	e8 c5 ff ff ff       	call   17c0 <func4>
+    17fb:	8d 44 00 01          	lea    0x1(%rax,%rax,1),%eax
+    17ff:	eb e1                	jmp    17e2 <func4+0x22>
+
+0000000000001801 <phase_4>:
+    1801:	f3 0f 1e fa          	endbr64
+    1805:	48 83 ec 18          	sub    $0x18,%rsp
+    1809:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    1810:	00 00 
+    1812:	48 89 44 24 08       	mov    %rax,0x8(%rsp)
+    1817:	31 c0                	xor    %eax,%eax
+    1819:	48 8d 4c 24 04       	lea    0x4(%rsp),%rcx
+    181e:	48 89 e2             	mov    %rsp,%rdx
+    1821:	48 8d 35 e7 1a 00 00 	lea    0x1ae7(%rip),%rsi        # 330f <array.3472+0x14f>
+    1828:	e8 93 fa ff ff       	call   12c0 <__isoc99_sscanf@plt>
+    182d:	83 f8 02             	cmp    $0x2,%eax
+    1830:	75 06                	jne    1838 <phase_4+0x37>
+    1832:	83 3c 24 0e          	cmpl   $0xe,(%rsp)
+    1836:	76 05                	jbe    183d <phase_4+0x3c>
+    1838:	e8 97 04 00 00       	call   1cd4 <explode_bomb>
+    183d:	ba 0e 00 00 00       	mov    $0xe,%edx
+    1842:	be 00 00 00 00       	mov    $0x0,%esi
+    1847:	8b 3c 24             	mov    (%rsp),%edi
+    184a:	e8 71 ff ff ff       	call   17c0 <func4>
+    184f:	83 f8 05             	cmp    $0x5,%eax
+    1852:	75 07                	jne    185b <phase_4+0x5a>
+    1854:	83 7c 24 04 05       	cmpl   $0x5,0x4(%rsp)
+    1859:	74 05                	je     1860 <phase_4+0x5f>
+    185b:	e8 74 04 00 00       	call   1cd4 <explode_bomb>
+    1860:	48 8b 44 24 08       	mov    0x8(%rsp),%rax
+    1865:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+    186c:	00 00 
+    186e:	75 05                	jne    1875 <phase_4+0x74>
+    1870:	48 83 c4 18          	add    $0x18,%rsp
+    1874:	c3                   	ret
+    1875:	e8 a6 f9 ff ff       	call   1220 <__stack_chk_fail@plt>
+
+000000000000187a <phase_5>:
+    187a:	f3 0f 1e fa          	endbr64
+    187e:	48 83 ec 18          	sub    $0x18,%rsp
+    1882:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    1889:	00 00 
+    188b:	48 89 44 24 08       	mov    %rax,0x8(%rsp)
+    1890:	31 c0                	xor    %eax,%eax
+    1892:	48 8d 4c 24 04       	lea    0x4(%rsp),%rcx
+    1897:	48 89 e2             	mov    %rsp,%rdx
+    189a:	48 8d 35 6e 1a 00 00 	lea    0x1a6e(%rip),%rsi        # 330f <array.3472+0x14f>
+    18a1:	e8 1a fa ff ff       	call   12c0 <__isoc99_sscanf@plt>
+    18a6:	83 f8 01             	cmp    $0x1,%eax
+    18a9:	7e 5a                	jle    1905 <phase_5+0x8b>
+    18ab:	8b 04 24             	mov    (%rsp),%eax
+    18ae:	83 e0 0f             	and    $0xf,%eax
+    18b1:	89 04 24             	mov    %eax,(%rsp)
+    18b4:	83 f8 0f             	cmp    $0xf,%eax
+    18b7:	74 32                	je     18eb <phase_5+0x71>
+    18b9:	b9 00 00 00 00       	mov    $0x0,%ecx
+    18be:	ba 00 00 00 00       	mov    $0x0,%edx
+    18c3:	48 8d 35 f6 18 00 00 	lea    0x18f6(%rip),%rsi        # 31c0 <array.3472>
+    18ca:	83 c2 01             	add    $0x1,%edx
+    18cd:	48 98                	cltq
+    18cf:	8b 04 86             	mov    (%rsi,%rax,4),%eax
+    18d2:	01 c1                	add    %eax,%ecx
+    18d4:	83 f8 0f             	cmp    $0xf,%eax
+    18d7:	75 f1                	jne    18ca <phase_5+0x50>
+    18d9:	c7 04 24 0f 00 00 00 	movl   $0xf,(%rsp)
+    18e0:	83 fa 0f             	cmp    $0xf,%edx
+    18e3:	75 06                	jne    18eb <phase_5+0x71>
+    18e5:	39 4c 24 04          	cmp    %ecx,0x4(%rsp)
+    18e9:	74 05                	je     18f0 <phase_5+0x76>
+    18eb:	e8 e4 03 00 00       	call   1cd4 <explode_bomb>
+    18f0:	48 8b 44 24 08       	mov    0x8(%rsp),%rax
+    18f5:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+    18fc:	00 00 
+    18fe:	75 0c                	jne    190c <phase_5+0x92>
+    1900:	48 83 c4 18          	add    $0x18,%rsp
+    1904:	c3                   	ret
+    1905:	e8 ca 03 00 00       	call   1cd4 <explode_bomb>
+    190a:	eb 9f                	jmp    18ab <phase_5+0x31>
+    190c:	e8 0f f9 ff ff       	call   1220 <__stack_chk_fail@plt>
+
+0000000000001911 <phase_6>:
+    1911:	f3 0f 1e fa          	endbr64
+    1915:	41 57                	push   %r15
+    1917:	41 56                	push   %r14
+    1919:	41 55                	push   %r13
+    191b:	41 54                	push   %r12
+    191d:	55                   	push   %rbp
+    191e:	53                   	push   %rbx
+    191f:	48 83 ec 68          	sub    $0x68,%rsp
+    1923:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    192a:	00 00 
+    192c:	48 89 44 24 58       	mov    %rax,0x58(%rsp)
+    1931:	31 c0                	xor    %eax,%eax
+    1933:	49 89 e6             	mov    %rsp,%r14
+    1936:	4c 89 f6             	mov    %r14,%rsi
+    1939:	e8 c2 03 00 00       	call   1d00 <read_six_numbers>
+    193e:	4d 89 f4             	mov    %r14,%r12
+    1941:	41 bf 01 00 00 00    	mov    $0x1,%r15d
+    1947:	49 89 e5             	mov    %rsp,%r13
+    194a:	e9 c1 00 00 00       	jmp    1a10 <phase_6+0xff>
+    194f:	e8 80 03 00 00       	call   1cd4 <explode_bomb>
+    1954:	e9 c9 00 00 00       	jmp    1a22 <phase_6+0x111>
+    1959:	e8 76 03 00 00       	call   1cd4 <explode_bomb>
+    195e:	48 83 c3 01          	add    $0x1,%rbx
+    1962:	83 fb 05             	cmp    $0x5,%ebx
+    1965:	0f 8f 9d 00 00 00    	jg     1a08 <phase_6+0xf7>
+    196b:	41 8b 44 9d 00       	mov    0x0(%r13,%rbx,4),%eax
+    1970:	39 45 00             	cmp    %eax,0x0(%rbp)
+    1973:	75 e9                	jne    195e <phase_6+0x4d>
+    1975:	eb e2                	jmp    1959 <phase_6+0x48>
+    1977:	49 8d 4c 24 18       	lea    0x18(%r12),%rcx
+    197c:	ba 07 00 00 00       	mov    $0x7,%edx
+    1981:	89 d0                	mov    %edx,%eax
+    1983:	41 2b 04 24          	sub    (%r12),%eax
+    1987:	41 89 04 24          	mov    %eax,(%r12)
+    198b:	49 83 c4 04          	add    $0x4,%r12
+    198f:	4c 39 e1             	cmp    %r12,%rcx
+    1992:	75 ed                	jne    1981 <phase_6+0x70>
+    1994:	be 00 00 00 00       	mov    $0x0,%esi
+    1999:	8b 0c b4             	mov    (%rsp,%rsi,4),%ecx
+    199c:	b8 01 00 00 00       	mov    $0x1,%eax
+    19a1:	48 8d 15 68 38 00 00 	lea    0x3868(%rip),%rdx        # 5210 <node1>
+    19a8:	83 f9 01             	cmp    $0x1,%ecx
+    19ab:	7e 0b                	jle    19b8 <phase_6+0xa7>
+    19ad:	48 8b 52 08          	mov    0x8(%rdx),%rdx
+    19b1:	83 c0 01             	add    $0x1,%eax
+    19b4:	39 c8                	cmp    %ecx,%eax
+    19b6:	75 f5                	jne    19ad <phase_6+0x9c>
+    19b8:	48 89 54 f4 20       	mov    %rdx,0x20(%rsp,%rsi,8)
+    19bd:	48 83 c6 01          	add    $0x1,%rsi
+    19c1:	48 83 fe 06          	cmp    $0x6,%rsi
+    19c5:	75 d2                	jne    1999 <phase_6+0x88>
+    19c7:	48 8b 5c 24 20       	mov    0x20(%rsp),%rbx
+    19cc:	48 8b 44 24 28       	mov    0x28(%rsp),%rax
+    19d1:	48 89 43 08          	mov    %rax,0x8(%rbx)
+    19d5:	48 8b 54 24 30       	mov    0x30(%rsp),%rdx
+    19da:	48 89 50 08          	mov    %rdx,0x8(%rax)
+    19de:	48 8b 44 24 38       	mov    0x38(%rsp),%rax
+    19e3:	48 89 42 08          	mov    %rax,0x8(%rdx)
+    19e7:	48 8b 54 24 40       	mov    0x40(%rsp),%rdx
+    19ec:	48 89 50 08          	mov    %rdx,0x8(%rax)
+    19f0:	48 8b 44 24 48       	mov    0x48(%rsp),%rax
+    19f5:	48 89 42 08          	mov    %rax,0x8(%rdx)
+    19f9:	48 c7 40 08 00 00 00 	movq   $0x0,0x8(%rax)
+    1a00:	00 
+    1a01:	bd 05 00 00 00       	mov    $0x5,%ebp
+    1a06:	eb 35                	jmp    1a3d <phase_6+0x12c>
+    1a08:	49 83 c7 01          	add    $0x1,%r15
+    1a0c:	49 83 c6 04          	add    $0x4,%r14
+    1a10:	4c 89 f5             	mov    %r14,%rbp
+    1a13:	41 8b 06             	mov    (%r14),%eax
+    1a16:	83 e8 01             	sub    $0x1,%eax
+    1a19:	83 f8 05             	cmp    $0x5,%eax
+    1a1c:	0f 87 2d ff ff ff    	ja     194f <phase_6+0x3e>
+    1a22:	41 83 ff 05          	cmp    $0x5,%r15d
+    1a26:	0f 8f 4b ff ff ff    	jg     1977 <phase_6+0x66>
+    1a2c:	4c 89 fb             	mov    %r15,%rbx
+    1a2f:	e9 37 ff ff ff       	jmp    196b <phase_6+0x5a>
+    1a34:	48 8b 5b 08          	mov    0x8(%rbx),%rbx
+    1a38:	83 ed 01             	sub    $0x1,%ebp
+    1a3b:	74 11                	je     1a4e <phase_6+0x13d>
+    1a3d:	48 8b 43 08          	mov    0x8(%rbx),%rax
+    1a41:	8b 00                	mov    (%rax),%eax
+    1a43:	39 03                	cmp    %eax,(%rbx)
+    1a45:	7d ed                	jge    1a34 <phase_6+0x123>
+    1a47:	e8 88 02 00 00       	call   1cd4 <explode_bomb>
+    1a4c:	eb e6                	jmp    1a34 <phase_6+0x123>
+    1a4e:	48 8b 44 24 58       	mov    0x58(%rsp),%rax
+    1a53:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+    1a5a:	00 00 
+    1a5c:	75 0f                	jne    1a6d <phase_6+0x15c>
+    1a5e:	48 83 c4 68          	add    $0x68,%rsp
+    1a62:	5b                   	pop    %rbx
+    1a63:	5d                   	pop    %rbp
+    1a64:	41 5c                	pop    %r12
+    1a66:	41 5d                	pop    %r13
+    1a68:	41 5e                	pop    %r14
+    1a6a:	41 5f                	pop    %r15
+    1a6c:	c3                   	ret
+    1a6d:	e8 ae f7 ff ff       	call   1220 <__stack_chk_fail@plt>
+
+0000000000001a72 <fun7>:
+    1a72:	f3 0f 1e fa          	endbr64
+    1a76:	48 85 ff             	test   %rdi,%rdi
+    1a79:	74 32                	je     1aad <fun7+0x3b>
+    1a7b:	48 83 ec 08          	sub    $0x8,%rsp
+    1a7f:	8b 17                	mov    (%rdi),%edx
+    1a81:	39 f2                	cmp    %esi,%edx
+    1a83:	7f 0c                	jg     1a91 <fun7+0x1f>
+    1a85:	b8 00 00 00 00       	mov    $0x0,%eax
+    1a8a:	75 12                	jne    1a9e <fun7+0x2c>
+    1a8c:	48 83 c4 08          	add    $0x8,%rsp
+    1a90:	c3                   	ret
+    1a91:	48 8b 7f 08          	mov    0x8(%rdi),%rdi
+    1a95:	e8 d8 ff ff ff       	call   1a72 <fun7>
+    1a9a:	01 c0                	add    %eax,%eax
+    1a9c:	eb ee                	jmp    1a8c <fun7+0x1a>
+    1a9e:	48 8b 7f 10          	mov    0x10(%rdi),%rdi
+    1aa2:	e8 cb ff ff ff       	call   1a72 <fun7>
+    1aa7:	8d 44 00 01          	lea    0x1(%rax,%rax,1),%eax
+    1aab:	eb df                	jmp    1a8c <fun7+0x1a>
+    1aad:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    1ab2:	c3                   	ret
+
+0000000000001ab3 <secret_phase>:
+    1ab3:	f3 0f 1e fa          	endbr64
+    1ab7:	53                   	push   %rbx
+    1ab8:	e8 88 02 00 00       	call   1d45 <read_line>
+    1abd:	48 89 c7             	mov    %rax,%rdi
+    1ac0:	ba 0a 00 00 00       	mov    $0xa,%edx
+    1ac5:	be 00 00 00 00       	mov    $0x0,%esi
+    1aca:	e8 d1 f7 ff ff       	call   12a0 <strtol@plt>
+    1acf:	48 89 c3             	mov    %rax,%rbx
+    1ad2:	8d 40 ff             	lea    -0x1(%rax),%eax
+    1ad5:	3d e8 03 00 00       	cmp    $0x3e8,%eax
+    1ada:	77 26                	ja     1b02 <secret_phase+0x4f>
+    1adc:	89 de                	mov    %ebx,%esi
+    1ade:	48 8d 3d 4b 36 00 00 	lea    0x364b(%rip),%rdi        # 5130 <n1>
+    1ae5:	e8 88 ff ff ff       	call   1a72 <fun7>
+    1aea:	83 f8 06             	cmp    $0x6,%eax
+    1aed:	75 1a                	jne    1b09 <secret_phase+0x56>
+    1aef:	48 8d 3d 7a 16 00 00 	lea    0x167a(%rip),%rdi        # 3170 <_IO_stdin_used+0x170>
+    1af6:	e8 05 f7 ff ff       	call   1200 <puts@plt>
+    1afb:	e8 8d 03 00 00       	call   1e8d <phase_defused>
+    1b00:	5b                   	pop    %rbx
+    1b01:	c3                   	ret
+    1b02:	e8 cd 01 00 00       	call   1cd4 <explode_bomb>
+    1b07:	eb d3                	jmp    1adc <secret_phase+0x29>
+    1b09:	e8 c6 01 00 00       	call   1cd4 <explode_bomb>
+    1b0e:	eb df                	jmp    1aef <secret_phase+0x3c>
+
+0000000000001b10 <sig_handler>:
+    1b10:	f3 0f 1e fa          	endbr64
+    1b14:	50                   	push   %rax
+    1b15:	58                   	pop    %rax
+    1b16:	48 83 ec 08          	sub    $0x8,%rsp
+    1b1a:	48 8d 3d df 16 00 00 	lea    0x16df(%rip),%rdi        # 3200 <array.3472+0x40>
+    1b21:	e8 da f6 ff ff       	call   1200 <puts@plt>
+    1b26:	bf 03 00 00 00       	mov    $0x3,%edi
+    1b2b:	e8 f0 f7 ff ff       	call   1320 <sleep@plt>
+    1b30:	48 8d 35 8b 17 00 00 	lea    0x178b(%rip),%rsi        # 32c2 <array.3472+0x102>
+    1b37:	bf 01 00 00 00       	mov    $0x1,%edi
+    1b3c:	b8 00 00 00 00       	mov    $0x0,%eax
+    1b41:	e8 8a f7 ff ff       	call   12d0 <__printf_chk@plt>
+    1b46:	48 8b 3d 13 3b 00 00 	mov    0x3b13(%rip),%rdi        # 5660 <stdout@GLIBC_2.2.5>
+    1b4d:	e8 5e f7 ff ff       	call   12b0 <fflush@plt>
+    1b52:	bf 01 00 00 00       	mov    $0x1,%edi
+    1b57:	e8 c4 f7 ff ff       	call   1320 <sleep@plt>
+    1b5c:	48 8d 3d 67 17 00 00 	lea    0x1767(%rip),%rdi        # 32ca <array.3472+0x10a>
+    1b63:	e8 98 f6 ff ff       	call   1200 <puts@plt>
+    1b68:	bf 10 00 00 00       	mov    $0x10,%edi
+    1b6d:	e8 7e f7 ff ff       	call   12f0 <exit@plt>
+
+0000000000001b72 <invalid_phase>:
+    1b72:	f3 0f 1e fa          	endbr64
+    1b76:	50                   	push   %rax
+    1b77:	58                   	pop    %rax
+    1b78:	48 83 ec 08          	sub    $0x8,%rsp
+    1b7c:	48 89 fa             	mov    %rdi,%rdx
+    1b7f:	48 8d 35 4c 17 00 00 	lea    0x174c(%rip),%rsi        # 32d2 <array.3472+0x112>
+    1b86:	bf 01 00 00 00       	mov    $0x1,%edi
+    1b8b:	b8 00 00 00 00       	mov    $0x0,%eax
+    1b90:	e8 3b f7 ff ff       	call   12d0 <__printf_chk@plt>
+    1b95:	bf 08 00 00 00       	mov    $0x8,%edi
+    1b9a:	e8 51 f7 ff ff       	call   12f0 <exit@plt>
+
+0000000000001b9f <string_length>:
+    1b9f:	f3 0f 1e fa          	endbr64
+    1ba3:	80 3f 00             	cmpb   $0x0,(%rdi)
+    1ba6:	74 12                	je     1bba <string_length+0x1b>
+    1ba8:	b8 00 00 00 00       	mov    $0x0,%eax
+    1bad:	48 83 c7 01          	add    $0x1,%rdi
+    1bb1:	83 c0 01             	add    $0x1,%eax
+    1bb4:	80 3f 00             	cmpb   $0x0,(%rdi)
+    1bb7:	75 f4                	jne    1bad <string_length+0xe>
+    1bb9:	c3                   	ret
+    1bba:	b8 00 00 00 00       	mov    $0x0,%eax
+    1bbf:	c3                   	ret
+
+0000000000001bc0 <strings_not_equal>:
+    1bc0:	f3 0f 1e fa          	endbr64
+    1bc4:	41 54                	push   %r12
+    1bc6:	55                   	push   %rbp
+    1bc7:	53                   	push   %rbx
+    1bc8:	48 89 fb             	mov    %rdi,%rbx
+    1bcb:	48 89 f5             	mov    %rsi,%rbp
+    1bce:	e8 cc ff ff ff       	call   1b9f <string_length>
+    1bd3:	41 89 c4             	mov    %eax,%r12d
+    1bd6:	48 89 ef             	mov    %rbp,%rdi
+    1bd9:	e8 c1 ff ff ff       	call   1b9f <string_length>
+    1bde:	89 c2                	mov    %eax,%edx
+    1be0:	b8 01 00 00 00       	mov    $0x1,%eax
+    1be5:	41 39 d4             	cmp    %edx,%r12d
+    1be8:	75 31                	jne    1c1b <strings_not_equal+0x5b>
+    1bea:	0f b6 13             	movzbl (%rbx),%edx
+    1bed:	84 d2                	test   %dl,%dl
+    1bef:	74 1e                	je     1c0f <strings_not_equal+0x4f>
+    1bf1:	b8 00 00 00 00       	mov    $0x0,%eax
+    1bf6:	38 54 05 00          	cmp    %dl,0x0(%rbp,%rax,1)
+    1bfa:	75 1a                	jne    1c16 <strings_not_equal+0x56>
+    1bfc:	48 83 c0 01          	add    $0x1,%rax
+    1c00:	0f b6 14 03          	movzbl (%rbx,%rax,1),%edx
+    1c04:	84 d2                	test   %dl,%dl
+    1c06:	75 ee                	jne    1bf6 <strings_not_equal+0x36>
+    1c08:	b8 00 00 00 00       	mov    $0x0,%eax
+    1c0d:	eb 0c                	jmp    1c1b <strings_not_equal+0x5b>
+    1c0f:	b8 00 00 00 00       	mov    $0x0,%eax
+    1c14:	eb 05                	jmp    1c1b <strings_not_equal+0x5b>
+    1c16:	b8 01 00 00 00       	mov    $0x1,%eax
+    1c1b:	5b                   	pop    %rbx
+    1c1c:	5d                   	pop    %rbp
+    1c1d:	41 5c                	pop    %r12
+    1c1f:	c3                   	ret
+
+0000000000001c20 <initialize_bomb>:
+    1c20:	f3 0f 1e fa          	endbr64
+    1c24:	48 83 ec 08          	sub    $0x8,%rsp
+    1c28:	48 8d 35 e1 fe ff ff 	lea    -0x11f(%rip),%rsi        # 1b10 <sig_handler>
+    1c2f:	bf 02 00 00 00       	mov    $0x2,%edi
+    1c34:	e8 37 f6 ff ff       	call   1270 <signal@plt>
+    1c39:	48 83 c4 08          	add    $0x8,%rsp
+    1c3d:	c3                   	ret
+
+0000000000001c3e <initialize_bomb_solve>:
+    1c3e:	f3 0f 1e fa          	endbr64
+    1c42:	c3                   	ret
+
+0000000000001c43 <blank_line>:
+    1c43:	f3 0f 1e fa          	endbr64
+    1c47:	55                   	push   %rbp
+    1c48:	53                   	push   %rbx
+    1c49:	48 83 ec 08          	sub    $0x8,%rsp
+    1c4d:	48 89 fd             	mov    %rdi,%rbp
+    1c50:	0f b6 5d 00          	movzbl 0x0(%rbp),%ebx
+    1c54:	84 db                	test   %bl,%bl
+    1c56:	74 1e                	je     1c76 <blank_line+0x33>
+    1c58:	e8 d3 f6 ff ff       	call   1330 <__ctype_b_loc@plt>
+    1c5d:	48 83 c5 01          	add    $0x1,%rbp
+    1c61:	48 0f be db          	movsbq %bl,%rbx
+    1c65:	48 8b 00             	mov    (%rax),%rax
+    1c68:	f6 44 58 01 20       	testb  $0x20,0x1(%rax,%rbx,2)
+    1c6d:	75 e1                	jne    1c50 <blank_line+0xd>
+    1c6f:	b8 00 00 00 00       	mov    $0x0,%eax
+    1c74:	eb 05                	jmp    1c7b <blank_line+0x38>
+    1c76:	b8 01 00 00 00       	mov    $0x1,%eax
+    1c7b:	48 83 c4 08          	add    $0x8,%rsp
+    1c7f:	5b                   	pop    %rbx
+    1c80:	5d                   	pop    %rbp
+    1c81:	c3                   	ret
+
+0000000000001c82 <skip>:
+    1c82:	f3 0f 1e fa          	endbr64
+    1c86:	55                   	push   %rbp
+    1c87:	53                   	push   %rbx
+    1c88:	48 83 ec 08          	sub    $0x8,%rsp
+    1c8c:	48 8d 2d 0d 3a 00 00 	lea    0x3a0d(%rip),%rbp        # 56a0 <input_strings>
+    1c93:	48 63 05 f2 39 00 00 	movslq 0x39f2(%rip),%rax        # 568c <num_input_strings>
+    1c9a:	48 8d 3c 80          	lea    (%rax,%rax,4),%rdi
+    1c9e:	48 c1 e7 04          	shl    $0x4,%rdi
+    1ca2:	48 01 ef             	add    %rbp,%rdi
+    1ca5:	48 8b 15 e4 39 00 00 	mov    0x39e4(%rip),%rdx        # 5690 <infile>
+    1cac:	be 50 00 00 00       	mov    $0x50,%esi
+    1cb1:	e8 aa f5 ff ff       	call   1260 <fgets@plt>
+    1cb6:	48 89 c3             	mov    %rax,%rbx
+    1cb9:	48 85 c0             	test   %rax,%rax
+    1cbc:	74 0c                	je     1cca <skip+0x48>
+    1cbe:	48 89 c7             	mov    %rax,%rdi
+    1cc1:	e8 7d ff ff ff       	call   1c43 <blank_line>
+    1cc6:	85 c0                	test   %eax,%eax
+    1cc8:	75 c9                	jne    1c93 <skip+0x11>
+    1cca:	48 89 d8             	mov    %rbx,%rax
+    1ccd:	48 83 c4 08          	add    $0x8,%rsp
+    1cd1:	5b                   	pop    %rbx
+    1cd2:	5d                   	pop    %rbp
+    1cd3:	c3                   	ret
+
+0000000000001cd4 <explode_bomb>:
+    1cd4:	f3 0f 1e fa          	endbr64
+    1cd8:	50                   	push   %rax
+    1cd9:	58                   	pop    %rax
+    1cda:	48 83 ec 08          	sub    $0x8,%rsp
+    1cde:	48 8d 3d fe 15 00 00 	lea    0x15fe(%rip),%rdi        # 32e3 <array.3472+0x123>
+    1ce5:	e8 16 f5 ff ff       	call   1200 <puts@plt>
+    1cea:	48 8d 3d fb 15 00 00 	lea    0x15fb(%rip),%rdi        # 32ec <array.3472+0x12c>
+    1cf1:	e8 0a f5 ff ff       	call   1200 <puts@plt>
+    1cf6:	bf 08 00 00 00       	mov    $0x8,%edi
+    1cfb:	e8 f0 f5 ff ff       	call   12f0 <exit@plt>
+
+0000000000001d00 <read_six_numbers>:
+    1d00:	f3 0f 1e fa          	endbr64
+    1d04:	48 83 ec 08          	sub    $0x8,%rsp
+    1d08:	48 89 f2             	mov    %rsi,%rdx
+    1d0b:	48 8d 4e 04          	lea    0x4(%rsi),%rcx
+    1d0f:	48 8d 46 14          	lea    0x14(%rsi),%rax
+    1d13:	50                   	push   %rax
+    1d14:	48 8d 46 10          	lea    0x10(%rsi),%rax
+    1d18:	50                   	push   %rax
+    1d19:	4c 8d 4e 0c          	lea    0xc(%rsi),%r9
+    1d1d:	4c 8d 46 08          	lea    0x8(%rsi),%r8
+    1d21:	48 8d 35 db 15 00 00 	lea    0x15db(%rip),%rsi        # 3303 <array.3472+0x143>
+    1d28:	b8 00 00 00 00       	mov    $0x0,%eax
+    1d2d:	e8 8e f5 ff ff       	call   12c0 <__isoc99_sscanf@plt>
+    1d32:	48 83 c4 10          	add    $0x10,%rsp
+    1d36:	83 f8 05             	cmp    $0x5,%eax
+    1d39:	7e 05                	jle    1d40 <read_six_numbers+0x40>
+    1d3b:	48 83 c4 08          	add    $0x8,%rsp
+    1d3f:	c3                   	ret
+    1d40:	e8 8f ff ff ff       	call   1cd4 <explode_bomb>
+
+0000000000001d45 <read_line>:
+    1d45:	f3 0f 1e fa          	endbr64
+    1d49:	48 83 ec 08          	sub    $0x8,%rsp
+    1d4d:	b8 00 00 00 00       	mov    $0x0,%eax
+    1d52:	e8 2b ff ff ff       	call   1c82 <skip>
+    1d57:	48 85 c0             	test   %rax,%rax
+    1d5a:	74 6f                	je     1dcb <read_line+0x86>
+    1d5c:	8b 35 2a 39 00 00    	mov    0x392a(%rip),%esi        # 568c <num_input_strings>
+    1d62:	48 63 c6             	movslq %esi,%rax
+    1d65:	48 8d 14 80          	lea    (%rax,%rax,4),%rdx
+    1d69:	48 c1 e2 04          	shl    $0x4,%rdx
+    1d6d:	48 8d 05 2c 39 00 00 	lea    0x392c(%rip),%rax        # 56a0 <input_strings>
+    1d74:	48 01 c2             	add    %rax,%rdx
+    1d77:	48 c7 c1 ff ff ff ff 	mov    $0xffffffffffffffff,%rcx
+    1d7e:	b8 00 00 00 00       	mov    $0x0,%eax
+    1d83:	48 89 d7             	mov    %rdx,%rdi
+    1d86:	f2 ae                	repnz scas (%rdi),%al
+    1d88:	48 f7 d1             	not    %rcx
+    1d8b:	48 83 e9 01          	sub    $0x1,%rcx
+    1d8f:	83 f9 4e             	cmp    $0x4e,%ecx
+    1d92:	0f 8f ab 00 00 00    	jg     1e43 <read_line+0xfe>
+    1d98:	83 e9 01             	sub    $0x1,%ecx
+    1d9b:	48 63 c9             	movslq %ecx,%rcx
+    1d9e:	48 63 c6             	movslq %esi,%rax
+    1da1:	48 8d 04 80          	lea    (%rax,%rax,4),%rax
+    1da5:	48 c1 e0 04          	shl    $0x4,%rax
+    1da9:	48 89 c7             	mov    %rax,%rdi
+    1dac:	48 8d 05 ed 38 00 00 	lea    0x38ed(%rip),%rax        # 56a0 <input_strings>
+    1db3:	48 01 f8             	add    %rdi,%rax
+    1db6:	c6 04 08 00          	movb   $0x0,(%rax,%rcx,1)
+    1dba:	83 c6 01             	add    $0x1,%esi
+    1dbd:	89 35 c9 38 00 00    	mov    %esi,0x38c9(%rip)        # 568c <num_input_strings>
+    1dc3:	48 89 d0             	mov    %rdx,%rax
+    1dc6:	48 83 c4 08          	add    $0x8,%rsp
+    1dca:	c3                   	ret
+    1dcb:	48 8b 05 9e 38 00 00 	mov    0x389e(%rip),%rax        # 5670 <stdin@GLIBC_2.2.5>
+    1dd2:	48 39 05 b7 38 00 00 	cmp    %rax,0x38b7(%rip)        # 5690 <infile>
+    1dd9:	74 1b                	je     1df6 <read_line+0xb1>
+    1ddb:	48 8d 3d 51 15 00 00 	lea    0x1551(%rip),%rdi        # 3333 <array.3472+0x173>
+    1de2:	e8 e9 f3 ff ff       	call   11d0 <getenv@plt>
+    1de7:	48 85 c0             	test   %rax,%rax
+    1dea:	74 20                	je     1e0c <read_line+0xc7>
+    1dec:	bf 00 00 00 00       	mov    $0x0,%edi
+    1df1:	e8 fa f4 ff ff       	call   12f0 <exit@plt>
+    1df6:	48 8d 3d 18 15 00 00 	lea    0x1518(%rip),%rdi        # 3315 <array.3472+0x155>
+    1dfd:	e8 fe f3 ff ff       	call   1200 <puts@plt>
+    1e02:	bf 08 00 00 00       	mov    $0x8,%edi
+    1e07:	e8 e4 f4 ff ff       	call   12f0 <exit@plt>
+    1e0c:	48 8b 05 5d 38 00 00 	mov    0x385d(%rip),%rax        # 5670 <stdin@GLIBC_2.2.5>
+    1e13:	48 89 05 76 38 00 00 	mov    %rax,0x3876(%rip)        # 5690 <infile>
+    1e1a:	b8 00 00 00 00       	mov    $0x0,%eax
+    1e1f:	e8 5e fe ff ff       	call   1c82 <skip>
+    1e24:	48 85 c0             	test   %rax,%rax
+    1e27:	0f 85 2f ff ff ff    	jne    1d5c <read_line+0x17>
+    1e2d:	48 8d 3d e1 14 00 00 	lea    0x14e1(%rip),%rdi        # 3315 <array.3472+0x155>
+    1e34:	e8 c7 f3 ff ff       	call   1200 <puts@plt>
+    1e39:	bf 00 00 00 00       	mov    $0x0,%edi
+    1e3e:	e8 ad f4 ff ff       	call   12f0 <exit@plt>
+    1e43:	48 8d 3d f4 14 00 00 	lea    0x14f4(%rip),%rdi        # 333e <array.3472+0x17e>
+    1e4a:	e8 b1 f3 ff ff       	call   1200 <puts@plt>
+    1e4f:	8b 05 37 38 00 00    	mov    0x3837(%rip),%eax        # 568c <num_input_strings>
+    1e55:	8d 50 01             	lea    0x1(%rax),%edx
+    1e58:	89 15 2e 38 00 00    	mov    %edx,0x382e(%rip)        # 568c <num_input_strings>
+    1e5e:	48 98                	cltq
+    1e60:	48 6b c0 50          	imul   $0x50,%rax,%rax
+    1e64:	48 8d 15 35 38 00 00 	lea    0x3835(%rip),%rdx        # 56a0 <input_strings>
+    1e6b:	48 be 2a 2a 2a 74 72 	movabs $0x636e7572742a2a2a,%rsi
+    1e72:	75 6e 63 
+    1e75:	48 bf 61 74 65 64 2a 	movabs $0x2a2a2a64657461,%rdi
+    1e7c:	2a 2a 00 
+    1e7f:	48 89 34 02          	mov    %rsi,(%rdx,%rax,1)
+    1e83:	48 89 7c 02 08       	mov    %rdi,0x8(%rdx,%rax,1)
+    1e88:	e8 47 fe ff ff       	call   1cd4 <explode_bomb>
+
+0000000000001e8d <phase_defused>:
+    1e8d:	f3 0f 1e fa          	endbr64
+    1e91:	48 83 ec 78          	sub    $0x78,%rsp
+    1e95:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    1e9c:	00 00 
+    1e9e:	48 89 44 24 68       	mov    %rax,0x68(%rsp)
+    1ea3:	31 c0                	xor    %eax,%eax
+    1ea5:	83 3d e0 37 00 00 06 	cmpl   $0x6,0x37e0(%rip)        # 568c <num_input_strings>
+    1eac:	74 15                	je     1ec3 <phase_defused+0x36>
+    1eae:	48 8b 44 24 68       	mov    0x68(%rsp),%rax
+    1eb3:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+    1eba:	00 00 
+    1ebc:	75 73                	jne    1f31 <phase_defused+0xa4>
+    1ebe:	48 83 c4 78          	add    $0x78,%rsp
+    1ec2:	c3                   	ret
+    1ec3:	48 8d 4c 24 0c       	lea    0xc(%rsp),%rcx
+    1ec8:	48 8d 54 24 08       	lea    0x8(%rsp),%rdx
+    1ecd:	4c 8d 44 24 10       	lea    0x10(%rsp),%r8
+    1ed2:	48 8d 35 80 14 00 00 	lea    0x1480(%rip),%rsi        # 3359 <array.3472+0x199>
+    1ed9:	48 8d 3d b0 38 00 00 	lea    0x38b0(%rip),%rdi        # 5790 <input_strings+0xf0>
+    1ee0:	e8 db f3 ff ff       	call   12c0 <__isoc99_sscanf@plt>
+    1ee5:	83 f8 03             	cmp    $0x3,%eax
+    1ee8:	74 0e                	je     1ef8 <phase_defused+0x6b>
+    1eea:	48 8d 3d a7 13 00 00 	lea    0x13a7(%rip),%rdi        # 3298 <array.3472+0xd8>
+    1ef1:	e8 0a f3 ff ff       	call   1200 <puts@plt>
+    1ef6:	eb b6                	jmp    1eae <phase_defused+0x21>
+    1ef8:	48 8d 7c 24 10       	lea    0x10(%rsp),%rdi
+    1efd:	48 8d 35 5e 14 00 00 	lea    0x145e(%rip),%rsi        # 3362 <array.3472+0x1a2>
+    1f04:	e8 b7 fc ff ff       	call   1bc0 <strings_not_equal>
+    1f09:	85 c0                	test   %eax,%eax
+    1f0b:	75 dd                	jne    1eea <phase_defused+0x5d>
+    1f0d:	48 8d 3d 24 13 00 00 	lea    0x1324(%rip),%rdi        # 3238 <array.3472+0x78>
+    1f14:	e8 e7 f2 ff ff       	call   1200 <puts@plt>
+    1f19:	48 8d 3d 40 13 00 00 	lea    0x1340(%rip),%rdi        # 3260 <array.3472+0xa0>
+    1f20:	e8 db f2 ff ff       	call   1200 <puts@plt>
+    1f25:	b8 00 00 00 00       	mov    $0x0,%eax
+    1f2a:	e8 84 fb ff ff       	call   1ab3 <secret_phase>
+    1f2f:	eb b9                	jmp    1eea <phase_defused+0x5d>
+    1f31:	e8 ea f2 ff ff       	call   1220 <__stack_chk_fail@plt>
+
+0000000000001f36 <sigalrm_handler>:
+    1f36:	f3 0f 1e fa          	endbr64
+    1f3a:	50                   	push   %rax
+    1f3b:	58                   	pop    %rax
+    1f3c:	48 83 ec 08          	sub    $0x8,%rsp
+    1f40:	b9 00 00 00 00       	mov    $0x0,%ecx
+    1f45:	48 8d 15 84 14 00 00 	lea    0x1484(%rip),%rdx        # 33d0 <array.3472+0x210>
+    1f4c:	be 01 00 00 00       	mov    $0x1,%esi
+    1f51:	48 8b 3d 28 37 00 00 	mov    0x3728(%rip),%rdi        # 5680 <stderr@GLIBC_2.2.5>
+    1f58:	b8 00 00 00 00       	mov    $0x0,%eax
+    1f5d:	e8 ae f3 ff ff       	call   1310 <__fprintf_chk@plt>
+    1f62:	bf 01 00 00 00       	mov    $0x1,%edi
+    1f67:	e8 84 f3 ff ff       	call   12f0 <exit@plt>
+
+0000000000001f6c <rio_readlineb>:
+    1f6c:	41 56                	push   %r14
+    1f6e:	41 55                	push   %r13
+    1f70:	41 54                	push   %r12
+    1f72:	55                   	push   %rbp
+    1f73:	53                   	push   %rbx
+    1f74:	48 89 f5             	mov    %rsi,%rbp
+    1f77:	48 83 fa 01          	cmp    $0x1,%rdx
+    1f7b:	0f 86 90 00 00 00    	jbe    2011 <rio_readlineb+0xa5>
+    1f81:	48 89 fb             	mov    %rdi,%rbx
+    1f84:	4c 8d 74 16 ff       	lea    -0x1(%rsi,%rdx,1),%r14
+    1f89:	41 bd 01 00 00 00    	mov    $0x1,%r13d
+    1f8f:	4c 8d 67 10          	lea    0x10(%rdi),%r12
+    1f93:	eb 54                	jmp    1fe9 <rio_readlineb+0x7d>
+    1f95:	e8 46 f2 ff ff       	call   11e0 <__errno_location@plt>
+    1f9a:	83 38 04             	cmpl   $0x4,(%rax)
+    1f9d:	75 53                	jne    1ff2 <rio_readlineb+0x86>
+    1f9f:	ba 00 20 00 00       	mov    $0x2000,%edx
+    1fa4:	4c 89 e6             	mov    %r12,%rsi
+    1fa7:	8b 3b                	mov    (%rbx),%edi
+    1fa9:	e8 a2 f2 ff ff       	call   1250 <read@plt>
+    1fae:	89 c2                	mov    %eax,%edx
+    1fb0:	89 43 04             	mov    %eax,0x4(%rbx)
+    1fb3:	85 c0                	test   %eax,%eax
+    1fb5:	78 de                	js     1f95 <rio_readlineb+0x29>
+    1fb7:	85 c0                	test   %eax,%eax
+    1fb9:	74 40                	je     1ffb <rio_readlineb+0x8f>
+    1fbb:	4c 89 63 08          	mov    %r12,0x8(%rbx)
+    1fbf:	48 8b 43 08          	mov    0x8(%rbx),%rax
+    1fc3:	0f b6 08             	movzbl (%rax),%ecx
+    1fc6:	48 83 c0 01          	add    $0x1,%rax
+    1fca:	48 89 43 08          	mov    %rax,0x8(%rbx)
+    1fce:	83 ea 01             	sub    $0x1,%edx
+    1fd1:	89 53 04             	mov    %edx,0x4(%rbx)
+    1fd4:	48 83 c5 01          	add    $0x1,%rbp
+    1fd8:	88 4d ff             	mov    %cl,-0x1(%rbp)
+    1fdb:	80 f9 0a             	cmp    $0xa,%cl
+    1fde:	74 3c                	je     201c <rio_readlineb+0xb0>
+    1fe0:	41 83 c5 01          	add    $0x1,%r13d
+    1fe4:	4c 39 f5             	cmp    %r14,%rbp
+    1fe7:	74 30                	je     2019 <rio_readlineb+0xad>
+    1fe9:	8b 53 04             	mov    0x4(%rbx),%edx
+    1fec:	85 d2                	test   %edx,%edx
+    1fee:	7e af                	jle    1f9f <rio_readlineb+0x33>
+    1ff0:	eb cd                	jmp    1fbf <rio_readlineb+0x53>
+    1ff2:	48 c7 c0 ff ff ff ff 	mov    $0xffffffffffffffff,%rax
+    1ff9:	eb 05                	jmp    2000 <rio_readlineb+0x94>
+    1ffb:	b8 00 00 00 00       	mov    $0x0,%eax
+    2000:	85 c0                	test   %eax,%eax
+    2002:	75 28                	jne    202c <rio_readlineb+0xc0>
+    2004:	b8 00 00 00 00       	mov    $0x0,%eax
+    2009:	41 83 fd 01          	cmp    $0x1,%r13d
+    200d:	75 0d                	jne    201c <rio_readlineb+0xb0>
+    200f:	eb 12                	jmp    2023 <rio_readlineb+0xb7>
+    2011:	41 bd 01 00 00 00    	mov    $0x1,%r13d
+    2017:	eb 03                	jmp    201c <rio_readlineb+0xb0>
+    2019:	4c 89 f5             	mov    %r14,%rbp
+    201c:	c6 45 00 00          	movb   $0x0,0x0(%rbp)
+    2020:	49 63 c5             	movslq %r13d,%rax
+    2023:	5b                   	pop    %rbx
+    2024:	5d                   	pop    %rbp
+    2025:	41 5c                	pop    %r12
+    2027:	41 5d                	pop    %r13
+    2029:	41 5e                	pop    %r14
+    202b:	c3                   	ret
+    202c:	48 c7 c0 ff ff ff ff 	mov    $0xffffffffffffffff,%rax
+    2033:	eb ee                	jmp    2023 <rio_readlineb+0xb7>
+
+0000000000002035 <submitr>:
+    2035:	f3 0f 1e fa          	endbr64
+    2039:	41 57                	push   %r15
+    203b:	41 56                	push   %r14
+    203d:	41 55                	push   %r13
+    203f:	41 54                	push   %r12
+    2041:	55                   	push   %rbp
+    2042:	53                   	push   %rbx
+    2043:	4c 8d 9c 24 00 60 ff 	lea    -0xa000(%rsp),%r11
+    204a:	ff 
+    204b:	48 81 ec 00 10 00 00 	sub    $0x1000,%rsp
+    2052:	48 83 0c 24 00       	orq    $0x0,(%rsp)
+    2057:	4c 39 dc             	cmp    %r11,%rsp
+    205a:	75 ef                	jne    204b <submitr+0x16>
+    205c:	48 83 ec 68          	sub    $0x68,%rsp
+    2060:	49 89 fd             	mov    %rdi,%r13
+    2063:	89 f5                	mov    %esi,%ebp
+    2065:	48 89 14 24          	mov    %rdx,(%rsp)
+    2069:	48 89 4c 24 08       	mov    %rcx,0x8(%rsp)
+    206e:	4c 89 44 24 18       	mov    %r8,0x18(%rsp)
+    2073:	4c 89 4c 24 10       	mov    %r9,0x10(%rsp)
+    2078:	48 8b 9c 24 a0 a0 00 	mov    0xa0a0(%rsp),%rbx
+    207f:	00 
+    2080:	4c 8b bc 24 a8 a0 00 	mov    0xa0a8(%rsp),%r15
+    2087:	00 
+    2088:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    208f:	00 00 
+    2091:	48 89 84 24 58 a0 00 	mov    %rax,0xa058(%rsp)
+    2098:	00 
+    2099:	31 c0                	xor    %eax,%eax
+    209b:	c7 44 24 2c 00 00 00 	movl   $0x0,0x2c(%rsp)
+    20a2:	00 
+    20a3:	ba 00 00 00 00       	mov    $0x0,%edx
+    20a8:	be 01 00 00 00       	mov    $0x1,%esi
+    20ad:	bf 02 00 00 00       	mov    $0x2,%edi
+    20b2:	e8 99 f2 ff ff       	call   1350 <socket@plt>
+    20b7:	85 c0                	test   %eax,%eax
+    20b9:	0f 88 17 01 00 00    	js     21d6 <submitr+0x1a1>
+    20bf:	41 89 c4             	mov    %eax,%r12d
+    20c2:	4c 89 ef             	mov    %r13,%rdi
+    20c5:	e8 b6 f1 ff ff       	call   1280 <gethostbyname@plt>
+    20ca:	48 85 c0             	test   %rax,%rax
+    20cd:	0f 84 53 01 00 00    	je     2226 <submitr+0x1f1>
+    20d3:	4c 8d 6c 24 30       	lea    0x30(%rsp),%r13
+    20d8:	48 c7 44 24 30 00 00 	movq   $0x0,0x30(%rsp)
+    20df:	00 00 
+    20e1:	48 c7 44 24 38 00 00 	movq   $0x0,0x38(%rsp)
+    20e8:	00 00 
+    20ea:	66 c7 44 24 30 02 00 	movw   $0x2,0x30(%rsp)
+    20f1:	48 63 50 14          	movslq 0x14(%rax),%rdx
+    20f5:	48 8b 40 18          	mov    0x18(%rax),%rax
+    20f9:	48 8d 7c 24 34       	lea    0x34(%rsp),%rdi
+    20fe:	b9 0c 00 00 00       	mov    $0xc,%ecx
+    2103:	48 8b 30             	mov    (%rax),%rsi
+    2106:	e8 85 f1 ff ff       	call   1290 <__memmove_chk@plt>
+    210b:	66 c1 c5 08          	rol    $0x8,%bp
+    210f:	66 89 6c 24 32       	mov    %bp,0x32(%rsp)
+    2114:	ba 10 00 00 00       	mov    $0x10,%edx
+    2119:	4c 89 ee             	mov    %r13,%rsi
+    211c:	44 89 e7             	mov    %r12d,%edi
+    211f:	e8 dc f1 ff ff       	call   1300 <connect@plt>
+    2124:	85 c0                	test   %eax,%eax
+    2126:	0f 88 65 01 00 00    	js     2291 <submitr+0x25c>
+    212c:	49 c7 c1 ff ff ff ff 	mov    $0xffffffffffffffff,%r9
+    2133:	b8 00 00 00 00       	mov    $0x0,%eax
+    2138:	4c 89 c9             	mov    %r9,%rcx
+    213b:	48 89 df             	mov    %rbx,%rdi
+    213e:	f2 ae                	repnz scas (%rdi),%al
+    2140:	48 f7 d1             	not    %rcx
+    2143:	48 89 ce             	mov    %rcx,%rsi
+    2146:	4c 89 c9             	mov    %r9,%rcx
+    2149:	48 8b 3c 24          	mov    (%rsp),%rdi
+    214d:	f2 ae                	repnz scas (%rdi),%al
+    214f:	49 89 c8             	mov    %rcx,%r8
+    2152:	4c 89 c9             	mov    %r9,%rcx
+    2155:	48 8b 7c 24 08       	mov    0x8(%rsp),%rdi
+    215a:	f2 ae                	repnz scas (%rdi),%al
+    215c:	48 89 ca             	mov    %rcx,%rdx
+    215f:	48 f7 d2             	not    %rdx
+    2162:	4c 89 c9             	mov    %r9,%rcx
+    2165:	48 8b 7c 24 10       	mov    0x10(%rsp),%rdi
+    216a:	f2 ae                	repnz scas (%rdi),%al
+    216c:	4c 29 c2             	sub    %r8,%rdx
+    216f:	48 29 ca             	sub    %rcx,%rdx
+    2172:	48 8d 44 76 fd       	lea    -0x3(%rsi,%rsi,2),%rax
+    2177:	48 8d 44 02 7b       	lea    0x7b(%rdx,%rax,1),%rax
+    217c:	48 3d 00 20 00 00    	cmp    $0x2000,%rax
+    2182:	0f 87 66 01 00 00    	ja     22ee <submitr+0x2b9>
+    2188:	48 8d 94 24 50 40 00 	lea    0x4050(%rsp),%rdx
+    218f:	00 
+    2190:	b9 00 04 00 00       	mov    $0x400,%ecx
+    2195:	b8 00 00 00 00       	mov    $0x0,%eax
+    219a:	48 89 d7             	mov    %rdx,%rdi
+    219d:	f3 48 ab             	rep stos %rax,(%rdi)
+    21a0:	48 c7 c1 ff ff ff ff 	mov    $0xffffffffffffffff,%rcx
+    21a7:	48 89 df             	mov    %rbx,%rdi
+    21aa:	f2 ae                	repnz scas (%rdi),%al
+    21ac:	48 f7 d1             	not    %rcx
+    21af:	48 8d 41 ff          	lea    -0x1(%rcx),%rax
+    21b3:	83 f9 01             	cmp    $0x1,%ecx
+    21b6:	0f 84 08 05 00 00    	je     26c4 <submitr+0x68f>
+    21bc:	8d 40 ff             	lea    -0x1(%rax),%eax
+    21bf:	4c 8d 74 03 01       	lea    0x1(%rbx,%rax,1),%r14
+    21c4:	48 89 d5             	mov    %rdx,%rbp
+    21c7:	49 bd d9 ff 00 00 00 	movabs $0x2000000000ffd9,%r13
+    21ce:	00 20 00 
+    21d1:	e9 a6 01 00 00       	jmp    237c <submitr+0x347>
+    21d6:	48 b8 45 72 72 6f 72 	movabs $0x43203a726f727245,%rax
+    21dd:	3a 20 43 
+    21e0:	48 ba 6c 69 65 6e 74 	movabs $0x6e7520746e65696c,%rdx
+    21e7:	20 75 6e 
+    21ea:	49 89 07             	mov    %rax,(%r15)
+    21ed:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    21f1:	48 b8 61 62 6c 65 20 	movabs $0x206f7420656c6261,%rax
+    21f8:	74 6f 20 
+    21fb:	48 ba 63 72 65 61 74 	movabs $0x7320657461657263,%rdx
+    2202:	65 20 73 
+    2205:	49 89 47 10          	mov    %rax,0x10(%r15)
+    2209:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    220d:	41 c7 47 20 6f 63 6b 	movl   $0x656b636f,0x20(%r15)
+    2214:	65 
+    2215:	66 41 c7 47 24 74 00 	movw   $0x74,0x24(%r15)
+    221c:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    2221:	e9 16 03 00 00       	jmp    253c <submitr+0x507>
+    2226:	48 b8 45 72 72 6f 72 	movabs $0x44203a726f727245,%rax
+    222d:	3a 20 44 
+    2230:	48 ba 4e 53 20 69 73 	movabs $0x6e7520736920534e,%rdx
+    2237:	20 75 6e 
+    223a:	49 89 07             	mov    %rax,(%r15)
+    223d:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    2241:	48 b8 61 62 6c 65 20 	movabs $0x206f7420656c6261,%rax
+    2248:	74 6f 20 
+    224b:	48 ba 72 65 73 6f 6c 	movabs $0x2065766c6f736572,%rdx
+    2252:	76 65 20 
+    2255:	49 89 47 10          	mov    %rax,0x10(%r15)
+    2259:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    225d:	48 b8 73 65 72 76 65 	movabs $0x6120726576726573,%rax
+    2264:	72 20 61 
+    2267:	49 89 47 20          	mov    %rax,0x20(%r15)
+    226b:	41 c7 47 28 64 64 72 	movl   $0x65726464,0x28(%r15)
+    2272:	65 
+    2273:	66 41 c7 47 2c 73 73 	movw   $0x7373,0x2c(%r15)
+    227a:	41 c6 47 2e 00       	movb   $0x0,0x2e(%r15)
+    227f:	44 89 e7             	mov    %r12d,%edi
+    2282:	e8 b9 ef ff ff       	call   1240 <close@plt>
+    2287:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    228c:	e9 ab 02 00 00       	jmp    253c <submitr+0x507>
+    2291:	48 b8 45 72 72 6f 72 	movabs $0x55203a726f727245,%rax
+    2298:	3a 20 55 
+    229b:	48 ba 6e 61 62 6c 65 	movabs $0x6f7420656c62616e,%rdx
+    22a2:	20 74 6f 
+    22a5:	49 89 07             	mov    %rax,(%r15)
+    22a8:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    22ac:	48 b8 20 63 6f 6e 6e 	movabs $0x7463656e6e6f6320,%rax
+    22b3:	65 63 74 
+    22b6:	48 ba 20 74 6f 20 74 	movabs $0x20656874206f7420,%rdx
+    22bd:	68 65 20 
+    22c0:	49 89 47 10          	mov    %rax,0x10(%r15)
+    22c4:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    22c8:	41 c7 47 20 73 65 72 	movl   $0x76726573,0x20(%r15)
+    22cf:	76 
+    22d0:	66 41 c7 47 24 65 72 	movw   $0x7265,0x24(%r15)
+    22d7:	41 c6 47 26 00       	movb   $0x0,0x26(%r15)
+    22dc:	44 89 e7             	mov    %r12d,%edi
+    22df:	e8 5c ef ff ff       	call   1240 <close@plt>
+    22e4:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    22e9:	e9 4e 02 00 00       	jmp    253c <submitr+0x507>
+    22ee:	48 b8 45 72 72 6f 72 	movabs $0x52203a726f727245,%rax
+    22f5:	3a 20 52 
+    22f8:	48 ba 65 73 75 6c 74 	movabs $0x747320746c757365,%rdx
+    22ff:	20 73 74 
+    2302:	49 89 07             	mov    %rax,(%r15)
+    2305:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    2309:	48 b8 72 69 6e 67 20 	movabs $0x6f6f7420676e6972,%rax
+    2310:	74 6f 6f 
+    2313:	48 ba 20 6c 61 72 67 	movabs $0x202e656772616c20,%rdx
+    231a:	65 2e 20 
+    231d:	49 89 47 10          	mov    %rax,0x10(%r15)
+    2321:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    2325:	48 b8 49 6e 63 72 65 	movabs $0x6573616572636e49,%rax
+    232c:	61 73 65 
+    232f:	48 ba 20 53 55 42 4d 	movabs $0x5254494d42555320,%rdx
+    2336:	49 54 52 
+    2339:	49 89 47 20          	mov    %rax,0x20(%r15)
+    233d:	49 89 57 28          	mov    %rdx,0x28(%r15)
+    2341:	48 b8 5f 4d 41 58 42 	movabs $0x46554258414d5f,%rax
+    2348:	55 46 00 
+    234b:	49 89 47 30          	mov    %rax,0x30(%r15)
+    234f:	44 89 e7             	mov    %r12d,%edi
+    2352:	e8 e9 ee ff ff       	call   1240 <close@plt>
+    2357:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    235c:	e9 db 01 00 00       	jmp    253c <submitr+0x507>
+    2361:	49 0f a3 c5          	bt     %rax,%r13
+    2365:	73 21                	jae    2388 <submitr+0x353>
+    2367:	44 88 45 00          	mov    %r8b,0x0(%rbp)
+    236b:	48 8d 6d 01          	lea    0x1(%rbp),%rbp
+    236f:	48 83 c3 01          	add    $0x1,%rbx
+    2373:	4c 39 f3             	cmp    %r14,%rbx
+    2376:	0f 84 48 03 00 00    	je     26c4 <submitr+0x68f>
+    237c:	44 0f b6 03          	movzbl (%rbx),%r8d
+    2380:	41 8d 40 d6          	lea    -0x2a(%r8),%eax
+    2384:	3c 35                	cmp    $0x35,%al
+    2386:	76 d9                	jbe    2361 <submitr+0x32c>
+    2388:	44 89 c0             	mov    %r8d,%eax
+    238b:	83 e0 df             	and    $0xffffffdf,%eax
+    238e:	83 e8 41             	sub    $0x41,%eax
+    2391:	3c 19                	cmp    $0x19,%al
+    2393:	76 d2                	jbe    2367 <submitr+0x332>
+    2395:	41 80 f8 20          	cmp    $0x20,%r8b
+    2399:	74 63                	je     23fe <submitr+0x3c9>
+    239b:	41 8d 40 e0          	lea    -0x20(%r8),%eax
+    239f:	3c 5f                	cmp    $0x5f,%al
+    23a1:	76 0a                	jbe    23ad <submitr+0x378>
+    23a3:	41 80 f8 09          	cmp    $0x9,%r8b
+    23a7:	0f 85 8a 02 00 00    	jne    2637 <submitr+0x602>
+    23ad:	48 8d bc 24 50 80 00 	lea    0x8050(%rsp),%rdi
+    23b4:	00 
+    23b5:	45 0f b6 c0          	movzbl %r8b,%r8d
+    23b9:	48 8d 0d e6 10 00 00 	lea    0x10e6(%rip),%rcx        # 34a6 <array.3472+0x2e6>
+    23c0:	ba 08 00 00 00       	mov    $0x8,%edx
+    23c5:	be 01 00 00 00       	mov    $0x1,%esi
+    23ca:	b8 00 00 00 00       	mov    $0x0,%eax
+    23cf:	e8 6c ef ff ff       	call   1340 <__sprintf_chk@plt>
+    23d4:	0f b6 84 24 50 80 00 	movzbl 0x8050(%rsp),%eax
+    23db:	00 
+    23dc:	88 45 00             	mov    %al,0x0(%rbp)
+    23df:	0f b6 84 24 51 80 00 	movzbl 0x8051(%rsp),%eax
+    23e6:	00 
+    23e7:	88 45 01             	mov    %al,0x1(%rbp)
+    23ea:	0f b6 84 24 52 80 00 	movzbl 0x8052(%rsp),%eax
+    23f1:	00 
+    23f2:	88 45 02             	mov    %al,0x2(%rbp)
+    23f5:	48 8d 6d 03          	lea    0x3(%rbp),%rbp
+    23f9:	e9 71 ff ff ff       	jmp    236f <submitr+0x33a>
+    23fe:	c6 45 00 2b          	movb   $0x2b,0x0(%rbp)
+    2402:	48 8d 6d 01          	lea    0x1(%rbp),%rbp
+    2406:	e9 64 ff ff ff       	jmp    236f <submitr+0x33a>
+    240b:	48 01 c5             	add    %rax,%rbp
+    240e:	48 29 c3             	sub    %rax,%rbx
+    2411:	0f 84 25 03 00 00    	je     273c <submitr+0x707>
+    2417:	48 89 da             	mov    %rbx,%rdx
+    241a:	48 89 ee             	mov    %rbp,%rsi
+    241d:	44 89 e7             	mov    %r12d,%edi
+    2420:	e8 eb ed ff ff       	call   1210 <write@plt>
+    2425:	48 85 c0             	test   %rax,%rax
+    2428:	7f e1                	jg     240b <submitr+0x3d6>
+    242a:	e8 b1 ed ff ff       	call   11e0 <__errno_location@plt>
+    242f:	83 38 04             	cmpl   $0x4,(%rax)
+    2432:	0f 85 a0 01 00 00    	jne    25d8 <submitr+0x5a3>
+    2438:	4c 89 e8             	mov    %r13,%rax
+    243b:	eb ce                	jmp    240b <submitr+0x3d6>
+    243d:	48 b8 45 72 72 6f 72 	movabs $0x43203a726f727245,%rax
+    2444:	3a 20 43 
+    2447:	48 ba 6c 69 65 6e 74 	movabs $0x6e7520746e65696c,%rdx
+    244e:	20 75 6e 
+    2451:	49 89 07             	mov    %rax,(%r15)
+    2454:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    2458:	48 b8 61 62 6c 65 20 	movabs $0x206f7420656c6261,%rax
+    245f:	74 6f 20 
+    2462:	48 ba 72 65 61 64 20 	movabs $0x7269662064616572,%rdx
+    2469:	66 69 72 
+    246c:	49 89 47 10          	mov    %rax,0x10(%r15)
+    2470:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    2474:	48 b8 73 74 20 68 65 	movabs $0x6564616568207473,%rax
+    247b:	61 64 65 
+    247e:	48 ba 72 20 66 72 6f 	movabs $0x73206d6f72662072,%rdx
+    2485:	6d 20 73 
+    2488:	49 89 47 20          	mov    %rax,0x20(%r15)
+    248c:	49 89 57 28          	mov    %rdx,0x28(%r15)
+    2490:	41 c7 47 30 65 72 76 	movl   $0x65767265,0x30(%r15)
+    2497:	65 
+    2498:	66 41 c7 47 34 72 00 	movw   $0x72,0x34(%r15)
+    249f:	44 89 e7             	mov    %r12d,%edi
+    24a2:	e8 99 ed ff ff       	call   1240 <close@plt>
+    24a7:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    24ac:	e9 8b 00 00 00       	jmp    253c <submitr+0x507>
+    24b1:	4c 8d 8c 24 50 80 00 	lea    0x8050(%rsp),%r9
+    24b8:	00 
+    24b9:	48 8d 0d 38 0f 00 00 	lea    0xf38(%rip),%rcx        # 33f8 <array.3472+0x238>
+    24c0:	48 c7 c2 ff ff ff ff 	mov    $0xffffffffffffffff,%rdx
+    24c7:	be 01 00 00 00       	mov    $0x1,%esi
+    24cc:	4c 89 ff             	mov    %r15,%rdi
+    24cf:	b8 00 00 00 00       	mov    $0x0,%eax
+    24d4:	e8 67 ee ff ff       	call   1340 <__sprintf_chk@plt>
+    24d9:	44 89 e7             	mov    %r12d,%edi
+    24dc:	e8 5f ed ff ff       	call   1240 <close@plt>
+    24e1:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    24e6:	eb 54                	jmp    253c <submitr+0x507>
+    24e8:	48 8d b4 24 50 20 00 	lea    0x2050(%rsp),%rsi
+    24ef:	00 
+    24f0:	48 8d 7c 24 40       	lea    0x40(%rsp),%rdi
+    24f5:	ba 00 20 00 00       	mov    $0x2000,%edx
+    24fa:	e8 6d fa ff ff       	call   1f6c <rio_readlineb>
+    24ff:	48 85 c0             	test   %rax,%rax
+    2502:	7e 61                	jle    2565 <submitr+0x530>
+    2504:	48 8d b4 24 50 20 00 	lea    0x2050(%rsp),%rsi
+    250b:	00 
+    250c:	4c 89 ff             	mov    %r15,%rdi
+    250f:	e8 dc ec ff ff       	call   11f0 <strcpy@plt>
+    2514:	44 89 e7             	mov    %r12d,%edi
+    2517:	e8 24 ed ff ff       	call   1240 <close@plt>
+    251c:	b9 03 00 00 00       	mov    $0x3,%ecx
+    2521:	48 8d 3d 99 0f 00 00 	lea    0xf99(%rip),%rdi        # 34c1 <array.3472+0x301>
+    2528:	4c 89 fe             	mov    %r15,%rsi
+    252b:	f3 a6                	repz cmpsb (%rdi),(%rsi)
+    252d:	0f 97 c0             	seta   %al
+    2530:	1c 00                	sbb    $0x0,%al
+    2532:	84 c0                	test   %al,%al
+    2534:	0f 95 c0             	setne  %al
+    2537:	0f b6 c0             	movzbl %al,%eax
+    253a:	f7 d8                	neg    %eax
+    253c:	48 8b 94 24 58 a0 00 	mov    0xa058(%rsp),%rdx
+    2543:	00 
+    2544:	64 48 33 14 25 28 00 	xor    %fs:0x28,%rdx
+    254b:	00 00 
+    254d:	0f 85 0c 03 00 00    	jne    285f <submitr+0x82a>
+    2553:	48 81 c4 68 a0 00 00 	add    $0xa068,%rsp
+    255a:	5b                   	pop    %rbx
+    255b:	5d                   	pop    %rbp
+    255c:	41 5c                	pop    %r12
+    255e:	41 5d                	pop    %r13
+    2560:	41 5e                	pop    %r14
+    2562:	41 5f                	pop    %r15
+    2564:	c3                   	ret
+    2565:	48 b8 45 72 72 6f 72 	movabs $0x43203a726f727245,%rax
+    256c:	3a 20 43 
+    256f:	48 ba 6c 69 65 6e 74 	movabs $0x6e7520746e65696c,%rdx
+    2576:	20 75 6e 
+    2579:	49 89 07             	mov    %rax,(%r15)
+    257c:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    2580:	48 b8 61 62 6c 65 20 	movabs $0x206f7420656c6261,%rax
+    2587:	74 6f 20 
+    258a:	48 ba 72 65 61 64 20 	movabs $0x6174732064616572,%rdx
+    2591:	73 74 61 
+    2594:	49 89 47 10          	mov    %rax,0x10(%r15)
+    2598:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    259c:	48 b8 74 75 73 20 6d 	movabs $0x7373656d20737574,%rax
+    25a3:	65 73 73 
+    25a6:	48 ba 61 67 65 20 66 	movabs $0x6d6f726620656761,%rdx
+    25ad:	72 6f 6d 
+    25b0:	49 89 47 20          	mov    %rax,0x20(%r15)
+    25b4:	49 89 57 28          	mov    %rdx,0x28(%r15)
+    25b8:	48 b8 20 73 65 72 76 	movabs $0x72657672657320,%rax
+    25bf:	65 72 00 
+    25c2:	49 89 47 30          	mov    %rax,0x30(%r15)
+    25c6:	44 89 e7             	mov    %r12d,%edi
+    25c9:	e8 72 ec ff ff       	call   1240 <close@plt>
+    25ce:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    25d3:	e9 64 ff ff ff       	jmp    253c <submitr+0x507>
+    25d8:	48 b8 45 72 72 6f 72 	movabs $0x43203a726f727245,%rax
+    25df:	3a 20 43 
+    25e2:	48 ba 6c 69 65 6e 74 	movabs $0x6e7520746e65696c,%rdx
+    25e9:	20 75 6e 
+    25ec:	49 89 07             	mov    %rax,(%r15)
+    25ef:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    25f3:	48 b8 61 62 6c 65 20 	movabs $0x206f7420656c6261,%rax
+    25fa:	74 6f 20 
+    25fd:	48 ba 77 72 69 74 65 	movabs $0x6f74206574697277,%rdx
+    2604:	20 74 6f 
+    2607:	49 89 47 10          	mov    %rax,0x10(%r15)
+    260b:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    260f:	48 b8 20 74 68 65 20 	movabs $0x7265732065687420,%rax
+    2616:	73 65 72 
+    2619:	49 89 47 20          	mov    %rax,0x20(%r15)
+    261d:	41 c7 47 28 76 65 72 	movl   $0x726576,0x28(%r15)
+    2624:	00 
+    2625:	44 89 e7             	mov    %r12d,%edi
+    2628:	e8 13 ec ff ff       	call   1240 <close@plt>
+    262d:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    2632:	e9 05 ff ff ff       	jmp    253c <submitr+0x507>
+    2637:	48 b8 45 72 72 6f 72 	movabs $0x52203a726f727245,%rax
+    263e:	3a 20 52 
+    2641:	48 ba 65 73 75 6c 74 	movabs $0x747320746c757365,%rdx
+    2648:	20 73 74 
+    264b:	49 89 07             	mov    %rax,(%r15)
+    264e:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    2652:	48 b8 72 69 6e 67 20 	movabs $0x6e6f6320676e6972,%rax
+    2659:	63 6f 6e 
+    265c:	48 ba 74 61 69 6e 73 	movabs $0x6e6120736e696174,%rdx
+    2663:	20 61 6e 
+    2666:	49 89 47 10          	mov    %rax,0x10(%r15)
+    266a:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    266e:	48 b8 20 69 6c 6c 65 	movabs $0x6c6167656c6c6920,%rax
+    2675:	67 61 6c 
+    2678:	48 ba 20 6f 72 20 75 	movabs $0x72706e7520726f20,%rdx
+    267f:	6e 70 72 
+    2682:	49 89 47 20          	mov    %rax,0x20(%r15)
+    2686:	49 89 57 28          	mov    %rdx,0x28(%r15)
+    268a:	48 b8 69 6e 74 61 62 	movabs $0x20656c6261746e69,%rax
+    2691:	6c 65 20 
+    2694:	48 ba 63 68 61 72 61 	movabs $0x6574636172616863,%rdx
+    269b:	63 74 65 
+    269e:	49 89 47 30          	mov    %rax,0x30(%r15)
+    26a2:	49 89 57 38          	mov    %rdx,0x38(%r15)
+    26a6:	66 41 c7 47 40 72 2e 	movw   $0x2e72,0x40(%r15)
+    26ad:	41 c6 47 42 00       	movb   $0x0,0x42(%r15)
+    26b2:	44 89 e7             	mov    %r12d,%edi
+    26b5:	e8 86 eb ff ff       	call   1240 <close@plt>
+    26ba:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    26bf:	e9 78 fe ff ff       	jmp    253c <submitr+0x507>
+    26c4:	48 8d 9c 24 50 20 00 	lea    0x2050(%rsp),%rbx
+    26cb:	00 
+    26cc:	48 83 ec 08          	sub    $0x8,%rsp
+    26d0:	48 8d 84 24 58 40 00 	lea    0x4058(%rsp),%rax
+    26d7:	00 
+    26d8:	50                   	push   %rax
+    26d9:	ff 74 24 20          	push   0x20(%rsp)
+    26dd:	ff 74 24 30          	push   0x30(%rsp)
+    26e1:	4c 8b 4c 24 28       	mov    0x28(%rsp),%r9
+    26e6:	4c 8b 44 24 20       	mov    0x20(%rsp),%r8
+    26eb:	48 8d 0d 36 0d 00 00 	lea    0xd36(%rip),%rcx        # 3428 <array.3472+0x268>
+    26f2:	ba 00 20 00 00       	mov    $0x2000,%edx
+    26f7:	be 01 00 00 00       	mov    $0x1,%esi
+    26fc:	48 89 df             	mov    %rbx,%rdi
+    26ff:	b8 00 00 00 00       	mov    $0x0,%eax
+    2704:	e8 37 ec ff ff       	call   1340 <__sprintf_chk@plt>
+    2709:	48 c7 c1 ff ff ff ff 	mov    $0xffffffffffffffff,%rcx
+    2710:	b8 00 00 00 00       	mov    $0x0,%eax
+    2715:	48 89 df             	mov    %rbx,%rdi
+    2718:	f2 ae                	repnz scas (%rdi),%al
+    271a:	48 f7 d1             	not    %rcx
+    271d:	48 83 c4 20          	add    $0x20,%rsp
+    2721:	48 8d ac 24 50 20 00 	lea    0x2050(%rsp),%rbp
+    2728:	00 
+    2729:	41 bd 00 00 00 00    	mov    $0x0,%r13d
+    272f:	48 89 cb             	mov    %rcx,%rbx
+    2732:	48 83 eb 01          	sub    $0x1,%rbx
+    2736:	0f 85 db fc ff ff    	jne    2417 <submitr+0x3e2>
+    273c:	44 89 64 24 40       	mov    %r12d,0x40(%rsp)
+    2741:	c7 44 24 44 00 00 00 	movl   $0x0,0x44(%rsp)
+    2748:	00 
+    2749:	48 8d 7c 24 40       	lea    0x40(%rsp),%rdi
+    274e:	48 8d 44 24 50       	lea    0x50(%rsp),%rax
+    2753:	48 89 44 24 48       	mov    %rax,0x48(%rsp)
+    2758:	48 8d b4 24 50 20 00 	lea    0x2050(%rsp),%rsi
+    275f:	00 
+    2760:	ba 00 20 00 00       	mov    $0x2000,%edx
+    2765:	e8 02 f8 ff ff       	call   1f6c <rio_readlineb>
+    276a:	48 85 c0             	test   %rax,%rax
+    276d:	0f 8e ca fc ff ff    	jle    243d <submitr+0x408>
+    2773:	48 8d 4c 24 2c       	lea    0x2c(%rsp),%rcx
+    2778:	48 8d 94 24 50 60 00 	lea    0x6050(%rsp),%rdx
+    277f:	00 
+    2780:	48 8d bc 24 50 20 00 	lea    0x2050(%rsp),%rdi
+    2787:	00 
+    2788:	4c 8d 84 24 50 80 00 	lea    0x8050(%rsp),%r8
+    278f:	00 
+    2790:	48 8d 35 16 0d 00 00 	lea    0xd16(%rip),%rsi        # 34ad <array.3472+0x2ed>
+    2797:	b8 00 00 00 00       	mov    $0x0,%eax
+    279c:	e8 1f eb ff ff       	call   12c0 <__isoc99_sscanf@plt>
+    27a1:	44 8b 44 24 2c       	mov    0x2c(%rsp),%r8d
+    27a6:	41 81 f8 c8 00 00 00 	cmp    $0xc8,%r8d
+    27ad:	0f 85 fe fc ff ff    	jne    24b1 <submitr+0x47c>
+    27b3:	48 8d 1d 04 0d 00 00 	lea    0xd04(%rip),%rbx        # 34be <array.3472+0x2fe>
+    27ba:	48 8d b4 24 50 20 00 	lea    0x2050(%rsp),%rsi
+    27c1:	00 
+    27c2:	b9 03 00 00 00       	mov    $0x3,%ecx
+    27c7:	48 89 df             	mov    %rbx,%rdi
+    27ca:	f3 a6                	repz cmpsb (%rdi),(%rsi)
+    27cc:	0f 97 c0             	seta   %al
+    27cf:	1c 00                	sbb    $0x0,%al
+    27d1:	84 c0                	test   %al,%al
+    27d3:	0f 84 0f fd ff ff    	je     24e8 <submitr+0x4b3>
+    27d9:	48 8d b4 24 50 20 00 	lea    0x2050(%rsp),%rsi
+    27e0:	00 
+    27e1:	48 8d 7c 24 40       	lea    0x40(%rsp),%rdi
+    27e6:	ba 00 20 00 00       	mov    $0x2000,%edx
+    27eb:	e8 7c f7 ff ff       	call   1f6c <rio_readlineb>
+    27f0:	48 85 c0             	test   %rax,%rax
+    27f3:	7f c5                	jg     27ba <submitr+0x785>
+    27f5:	48 b8 45 72 72 6f 72 	movabs $0x43203a726f727245,%rax
+    27fc:	3a 20 43 
+    27ff:	48 ba 6c 69 65 6e 74 	movabs $0x6e7520746e65696c,%rdx
+    2806:	20 75 6e 
+    2809:	49 89 07             	mov    %rax,(%r15)
+    280c:	49 89 57 08          	mov    %rdx,0x8(%r15)
+    2810:	48 b8 61 62 6c 65 20 	movabs $0x206f7420656c6261,%rax
+    2817:	74 6f 20 
+    281a:	48 ba 72 65 61 64 20 	movabs $0x6165682064616572,%rdx
+    2821:	68 65 61 
+    2824:	49 89 47 10          	mov    %rax,0x10(%r15)
+    2828:	49 89 57 18          	mov    %rdx,0x18(%r15)
+    282c:	48 b8 64 65 72 73 20 	movabs $0x6f72662073726564,%rax
+    2833:	66 72 6f 
+    2836:	48 ba 6d 20 73 65 72 	movabs $0x726576726573206d,%rdx
+    283d:	76 65 72 
+    2840:	49 89 47 20          	mov    %rax,0x20(%r15)
+    2844:	49 89 57 28          	mov    %rdx,0x28(%r15)
+    2848:	41 c6 47 30 00       	movb   $0x0,0x30(%r15)
+    284d:	44 89 e7             	mov    %r12d,%edi
+    2850:	e8 eb e9 ff ff       	call   1240 <close@plt>
+    2855:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    285a:	e9 dd fc ff ff       	jmp    253c <submitr+0x507>
+    285f:	e8 bc e9 ff ff       	call   1220 <__stack_chk_fail@plt>
+
+0000000000002864 <init_timeout>:
+    2864:	f3 0f 1e fa          	endbr64
+    2868:	85 ff                	test   %edi,%edi
+    286a:	75 01                	jne    286d <init_timeout+0x9>
+    286c:	c3                   	ret
+    286d:	53                   	push   %rbx
+    286e:	89 fb                	mov    %edi,%ebx
+    2870:	48 8d 35 bf f6 ff ff 	lea    -0x941(%rip),%rsi        # 1f36 <sigalrm_handler>
+    2877:	bf 0e 00 00 00       	mov    $0xe,%edi
+    287c:	e8 ef e9 ff ff       	call   1270 <signal@plt>
+    2881:	85 db                	test   %ebx,%ebx
+    2883:	bf 00 00 00 00       	mov    $0x0,%edi
+    2888:	0f 49 fb             	cmovns %ebx,%edi
+    288b:	e8 a0 e9 ff ff       	call   1230 <alarm@plt>
+    2890:	5b                   	pop    %rbx
+    2891:	c3                   	ret
+
+0000000000002892 <init_driver>:
+    2892:	f3 0f 1e fa          	endbr64
+    2896:	41 54                	push   %r12
+    2898:	55                   	push   %rbp
+    2899:	53                   	push   %rbx
+    289a:	48 83 ec 20          	sub    $0x20,%rsp
+    289e:	48 89 fd             	mov    %rdi,%rbp
+    28a1:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    28a8:	00 00 
+    28aa:	48 89 44 24 18       	mov    %rax,0x18(%rsp)
+    28af:	31 c0                	xor    %eax,%eax
+    28b1:	be 01 00 00 00       	mov    $0x1,%esi
+    28b6:	bf 0d 00 00 00       	mov    $0xd,%edi
+    28bb:	e8 b0 e9 ff ff       	call   1270 <signal@plt>
+    28c0:	be 01 00 00 00       	mov    $0x1,%esi
+    28c5:	bf 1d 00 00 00       	mov    $0x1d,%edi
+    28ca:	e8 a1 e9 ff ff       	call   1270 <signal@plt>
+    28cf:	be 01 00 00 00       	mov    $0x1,%esi
+    28d4:	bf 1d 00 00 00       	mov    $0x1d,%edi
+    28d9:	e8 92 e9 ff ff       	call   1270 <signal@plt>
+    28de:	ba 00 00 00 00       	mov    $0x0,%edx
+    28e3:	be 01 00 00 00       	mov    $0x1,%esi
+    28e8:	bf 02 00 00 00       	mov    $0x2,%edi
+    28ed:	e8 5e ea ff ff       	call   1350 <socket@plt>
+    28f2:	85 c0                	test   %eax,%eax
+    28f4:	0f 88 9c 00 00 00    	js     2996 <init_driver+0x104>
+    28fa:	89 c3                	mov    %eax,%ebx
+    28fc:	48 8d 3d c1 0b 00 00 	lea    0xbc1(%rip),%rdi        # 34c4 <array.3472+0x304>
+    2903:	e8 78 e9 ff ff       	call   1280 <gethostbyname@plt>
+    2908:	48 85 c0             	test   %rax,%rax
+    290b:	0f 84 d1 00 00 00    	je     29e2 <init_driver+0x150>
+    2911:	49 89 e4             	mov    %rsp,%r12
+    2914:	48 c7 04 24 00 00 00 	movq   $0x0,(%rsp)
+    291b:	00 
+    291c:	48 c7 44 24 08 00 00 	movq   $0x0,0x8(%rsp)
+    2923:	00 00 
+    2925:	66 c7 04 24 02 00    	movw   $0x2,(%rsp)
+    292b:	48 63 50 14          	movslq 0x14(%rax),%rdx
+    292f:	48 8b 40 18          	mov    0x18(%rax),%rax
+    2933:	48 8d 7c 24 04       	lea    0x4(%rsp),%rdi
+    2938:	b9 0c 00 00 00       	mov    $0xc,%ecx
+    293d:	48 8b 30             	mov    (%rax),%rsi
+    2940:	e8 4b e9 ff ff       	call   1290 <__memmove_chk@plt>
+    2945:	66 c7 44 24 02 3b 6e 	movw   $0x6e3b,0x2(%rsp)
+    294c:	ba 10 00 00 00       	mov    $0x10,%edx
+    2951:	4c 89 e6             	mov    %r12,%rsi
+    2954:	89 df                	mov    %ebx,%edi
+    2956:	e8 a5 e9 ff ff       	call   1300 <connect@plt>
+    295b:	85 c0                	test   %eax,%eax
+    295d:	0f 88 e7 00 00 00    	js     2a4a <init_driver+0x1b8>
+    2963:	89 df                	mov    %ebx,%edi
+    2965:	e8 d6 e8 ff ff       	call   1240 <close@plt>
+    296a:	66 c7 45 00 4f 4b    	movw   $0x4b4f,0x0(%rbp)
+    2970:	c6 45 02 00          	movb   $0x0,0x2(%rbp)
+    2974:	b8 00 00 00 00       	mov    $0x0,%eax
+    2979:	48 8b 4c 24 18       	mov    0x18(%rsp),%rcx
+    297e:	64 48 33 0c 25 28 00 	xor    %fs:0x28,%rcx
+    2985:	00 00 
+    2987:	0f 85 f5 00 00 00    	jne    2a82 <init_driver+0x1f0>
+    298d:	48 83 c4 20          	add    $0x20,%rsp
+    2991:	5b                   	pop    %rbx
+    2992:	5d                   	pop    %rbp
+    2993:	41 5c                	pop    %r12
+    2995:	c3                   	ret
+    2996:	48 b8 45 72 72 6f 72 	movabs $0x43203a726f727245,%rax
+    299d:	3a 20 43 
+    29a0:	48 ba 6c 69 65 6e 74 	movabs $0x6e7520746e65696c,%rdx
+    29a7:	20 75 6e 
+    29aa:	48 89 45 00          	mov    %rax,0x0(%rbp)
+    29ae:	48 89 55 08          	mov    %rdx,0x8(%rbp)
+    29b2:	48 b8 61 62 6c 65 20 	movabs $0x206f7420656c6261,%rax
+    29b9:	74 6f 20 
+    29bc:	48 ba 63 72 65 61 74 	movabs $0x7320657461657263,%rdx
+    29c3:	65 20 73 
+    29c6:	48 89 45 10          	mov    %rax,0x10(%rbp)
+    29ca:	48 89 55 18          	mov    %rdx,0x18(%rbp)
+    29ce:	c7 45 20 6f 63 6b 65 	movl   $0x656b636f,0x20(%rbp)
+    29d5:	66 c7 45 24 74 00    	movw   $0x74,0x24(%rbp)
+    29db:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    29e0:	eb 97                	jmp    2979 <init_driver+0xe7>
+    29e2:	48 b8 45 72 72 6f 72 	movabs $0x44203a726f727245,%rax
+    29e9:	3a 20 44 
+    29ec:	48 ba 4e 53 20 69 73 	movabs $0x6e7520736920534e,%rdx
+    29f3:	20 75 6e 
+    29f6:	48 89 45 00          	mov    %rax,0x0(%rbp)
+    29fa:	48 89 55 08          	mov    %rdx,0x8(%rbp)
+    29fe:	48 b8 61 62 6c 65 20 	movabs $0x206f7420656c6261,%rax
+    2a05:	74 6f 20 
+    2a08:	48 ba 72 65 73 6f 6c 	movabs $0x2065766c6f736572,%rdx
+    2a0f:	76 65 20 
+    2a12:	48 89 45 10          	mov    %rax,0x10(%rbp)
+    2a16:	48 89 55 18          	mov    %rdx,0x18(%rbp)
+    2a1a:	48 b8 73 65 72 76 65 	movabs $0x6120726576726573,%rax
+    2a21:	72 20 61 
+    2a24:	48 89 45 20          	mov    %rax,0x20(%rbp)
+    2a28:	c7 45 28 64 64 72 65 	movl   $0x65726464,0x28(%rbp)
+    2a2f:	66 c7 45 2c 73 73    	movw   $0x7373,0x2c(%rbp)
+    2a35:	c6 45 2e 00          	movb   $0x0,0x2e(%rbp)
+    2a39:	89 df                	mov    %ebx,%edi
+    2a3b:	e8 00 e8 ff ff       	call   1240 <close@plt>
+    2a40:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    2a45:	e9 2f ff ff ff       	jmp    2979 <init_driver+0xe7>
+    2a4a:	4c 8d 05 73 0a 00 00 	lea    0xa73(%rip),%r8        # 34c4 <array.3472+0x304>
+    2a51:	48 8d 0d 28 0a 00 00 	lea    0xa28(%rip),%rcx        # 3480 <array.3472+0x2c0>
+    2a58:	48 c7 c2 ff ff ff ff 	mov    $0xffffffffffffffff,%rdx
+    2a5f:	be 01 00 00 00       	mov    $0x1,%esi
+    2a64:	48 89 ef             	mov    %rbp,%rdi
+    2a67:	b8 00 00 00 00       	mov    $0x0,%eax
+    2a6c:	e8 cf e8 ff ff       	call   1340 <__sprintf_chk@plt>
+    2a71:	89 df                	mov    %ebx,%edi
+    2a73:	e8 c8 e7 ff ff       	call   1240 <close@plt>
+    2a78:	b8 ff ff ff ff       	mov    $0xffffffff,%eax
+    2a7d:	e9 f7 fe ff ff       	jmp    2979 <init_driver+0xe7>
+    2a82:	e8 99 e7 ff ff       	call   1220 <__stack_chk_fail@plt>
+
+0000000000002a87 <driver_post>:
+    2a87:	f3 0f 1e fa          	endbr64
+    2a8b:	53                   	push   %rbx
+    2a8c:	4c 89 c3             	mov    %r8,%rbx
+    2a8f:	85 c9                	test   %ecx,%ecx
+    2a91:	75 17                	jne    2aaa <driver_post+0x23>
+    2a93:	48 85 ff             	test   %rdi,%rdi
+    2a96:	74 05                	je     2a9d <driver_post+0x16>
+    2a98:	80 3f 00             	cmpb   $0x0,(%rdi)
+    2a9b:	75 33                	jne    2ad0 <driver_post+0x49>
+    2a9d:	66 c7 03 4f 4b       	movw   $0x4b4f,(%rbx)
+    2aa2:	c6 43 02 00          	movb   $0x0,0x2(%rbx)
+    2aa6:	89 c8                	mov    %ecx,%eax
+    2aa8:	5b                   	pop    %rbx
+    2aa9:	c3                   	ret
+    2aaa:	48 8d 35 2b 0a 00 00 	lea    0xa2b(%rip),%rsi        # 34dc <array.3472+0x31c>
+    2ab1:	bf 01 00 00 00       	mov    $0x1,%edi
+    2ab6:	b8 00 00 00 00       	mov    $0x0,%eax
+    2abb:	e8 10 e8 ff ff       	call   12d0 <__printf_chk@plt>
+    2ac0:	66 c7 03 4f 4b       	movw   $0x4b4f,(%rbx)
+    2ac5:	c6 43 02 00          	movb   $0x0,0x2(%rbx)
+    2ac9:	b8 00 00 00 00       	mov    $0x0,%eax
+    2ace:	eb d8                	jmp    2aa8 <driver_post+0x21>
+    2ad0:	41 50                	push   %r8
+    2ad2:	52                   	push   %rdx
+    2ad3:	4c 8d 0d 19 0a 00 00 	lea    0xa19(%rip),%r9        # 34f3 <array.3472+0x333>
+    2ada:	49 89 f0             	mov    %rsi,%r8
+    2add:	48 89 f9             	mov    %rdi,%rcx
+    2ae0:	48 8d 15 14 0a 00 00 	lea    0xa14(%rip),%rdx        # 34fb <array.3472+0x33b>
+    2ae7:	be 6e 3b 00 00       	mov    $0x3b6e,%esi
+    2aec:	48 8d 3d d1 09 00 00 	lea    0x9d1(%rip),%rdi        # 34c4 <array.3472+0x304>
+    2af3:	e8 3d f5 ff ff       	call   2035 <submitr>
+    2af8:	48 83 c4 10          	add    $0x10,%rsp
+    2afc:	eb aa                	jmp    2aa8 <driver_post+0x21>
+    2afe:	66 90                	xchg   %ax,%ax
+
+0000000000002b00 <__libc_csu_init>:
+    2b00:	f3 0f 1e fa          	endbr64
+    2b04:	41 57                	push   %r15
+    2b06:	4c 8d 3d eb 21 00 00 	lea    0x21eb(%rip),%r15        # 4cf8 <__frame_dummy_init_array_entry>
+    2b0d:	41 56                	push   %r14
+    2b0f:	49 89 d6             	mov    %rdx,%r14
+    2b12:	41 55                	push   %r13
+    2b14:	49 89 f5             	mov    %rsi,%r13
+    2b17:	41 54                	push   %r12
+    2b19:	41 89 fc             	mov    %edi,%r12d
+    2b1c:	55                   	push   %rbp
+    2b1d:	48 8d 2d dc 21 00 00 	lea    0x21dc(%rip),%rbp        # 4d00 <__do_global_dtors_aux_fini_array_entry>
+    2b24:	53                   	push   %rbx
+    2b25:	4c 29 fd             	sub    %r15,%rbp
+    2b28:	48 83 ec 08          	sub    $0x8,%rsp
+    2b2c:	e8 cf e4 ff ff       	call   1000 <_init>
+    2b31:	48 c1 fd 03          	sar    $0x3,%rbp
+    2b35:	74 1f                	je     2b56 <__libc_csu_init+0x56>
+    2b37:	31 db                	xor    %ebx,%ebx
+    2b39:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    2b40:	4c 89 f2             	mov    %r14,%rdx
+    2b43:	4c 89 ee             	mov    %r13,%rsi
+    2b46:	44 89 e7             	mov    %r12d,%edi
+    2b49:	41 ff 14 df          	call   *(%r15,%rbx,8)
+    2b4d:	48 83 c3 01          	add    $0x1,%rbx
+    2b51:	48 39 dd             	cmp    %rbx,%rbp
+    2b54:	75 ea                	jne    2b40 <__libc_csu_init+0x40>
+    2b56:	48 83 c4 08          	add    $0x8,%rsp
+    2b5a:	5b                   	pop    %rbx
+    2b5b:	5d                   	pop    %rbp
+    2b5c:	41 5c                	pop    %r12
+    2b5e:	41 5d                	pop    %r13
+    2b60:	41 5e                	pop    %r14
+    2b62:	41 5f                	pop    %r15
+    2b64:	c3                   	ret
+    2b65:	66 66 2e 0f 1f 84 00 	data16 cs nopw 0x0(%rax,%rax,1)
+    2b6c:	00 00 00 00 
+
+0000000000002b70 <__libc_csu_fini>:
+    2b70:	f3 0f 1e fa          	endbr64
+    2b74:	c3                   	ret
+
+Disassembly of section .fini:
+
+0000000000002b78 <_fini>:
+    2b78:	f3 0f 1e fa          	endbr64
+    2b7c:	48 83 ec 08          	sub    $0x8,%rsp
+    2b80:	48 83 c4 08          	add    $0x8,%rsp
+    2b84:	c3                   	ret

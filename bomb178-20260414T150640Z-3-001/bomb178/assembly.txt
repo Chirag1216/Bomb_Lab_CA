@@ -1,0 +1,206 @@
+
+0000000000001639 <phase_3>:
+
+
+--- This is the Stack Canary (for security purposes): ---
+    1639:	f3 0f 1e fa          	endbr64
+    163d:	48 83 ec 18          	sub    $0x18,%rsp
+    1641:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    1648:	00 00 
+    164a:	48 89 44 24 08       	mov    %rax,0x8(%rsp)
+    164f:	31 c0                	xor    %eax,%eax 
+
+
+
+--- This is the taking variable part: ---
+    1651:	48 8d 4c 24 04       	lea    0x4(%rsp),%rcx
+    1656:	48 89 e2             	mov    %rsp,%rdx
+    1659:	48 8d 35 cf 1c 00 00 	lea    0x1ccf(%rip),%rsi        # 332f <array.3471+0x14f>
+    1660:	e8 5b fc ff ff       	call   12c0 <__isoc99_sscanf@plt>
+
+
+
+--- This part checks if number of inputs >= 1 : ---
+    1665:	83 f8 01             	cmp    $0x1,%eax
+    1668:	7e 1e                	jle    1688 <phase_3+0x4f>
+
+
+--- this part checks if x <0 or x>7 if so then explode the bomb ---
+    166a:	83 3c 24 07          	cmpl   $0x7,(%rsp)
+    166e:	0f 87 9a 00 00 00    	ja     170e <phase_3+0xd5>
+
+
+--- This part loads which switch case we chose using a jump table (x=0,1,2,...6) ---
+    1674:	8b 04 24             	mov    (%rsp),%eax
+    1677:	48 8d 15 42 1b 00 00 	lea    0x1b42(%rip),%rdx        # 31c0 <_IO_stdin_used+0x1c0>
+    167e:	48 63 04 82          	movslq (%rdx,%rax,4),%rax
+    1682:	48 01 d0             	add    %rdx,%rax
+    1685:	3e ff e0             	notrack jmp *%rax
+
+
+
+
+    1688:	e8 6d 05 00 00       	call   1bfa <explode_bomb>
+    168d:	eb db                	jmp    166a <phase_3+0x31>
+
+
+--- if x = 0 it lands at 168f else This is a shared table : ---
+    168f:	b8 fb 00 00 00       	mov    $0xfb,%eax
+    1694:	2d ac 01 00 00       	sub    $0x1ac,%eax
+    1699:	05 bd 00 00 00       	add    $0xbd,%eax
+    169e:	2d b1 02 00 00       	sub    $0x2b1,%eax
+    16a3:	05 b1 02 00 00       	add    $0x2b1,%eax
+    16a8:	2d b1 02 00 00       	sub    $0x2b1,%eax
+    16ad:	05 b1 02 00 00       	add    $0x2b1,%eax
+    16b2:	2d b1 02 00 00       	sub    $0x2b1,%eax
+
+
+
+--- Twist here it expects x <=5  and here they compare y to the switch value if same then solved---
+    16b7:	83 3c 24 05          	cmpl   $0x5,(%rsp)
+    16bb:	7f 06                	jg     16c3 <phase_3+0x8a>
+    16bd:	39 44 24 04          	cmp    %eax,0x4(%rsp)
+    16c1:	74 05                	je     16c8 <phase_3+0x8f>
+    16c3:	e8 32 05 00 00       	call   1bfa <explode_bomb>
+
+--- This is done at end of function to check the cannary value and return ---
+    16c8:	48 8b 44 24 08       	mov    0x8(%rsp),%rax
+    16cd:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+    16d4:	00 00 
+    16d6:	75 42                	jne    171a <phase_3+0xe1>
+    16d8:	48 83 c4 18          	add    $0x18,%rsp
+    16dc:	c3                   	ret
+
+
+
+--- Jump to case 1: ---
+    16dd:	b8 00 00 00 00       	mov    $0x0,%eax
+    16e2:	eb b0                	jmp    1694 <phase_3+0x5b>
+
+--- Jump to case 2: ---
+    16e4:	b8 00 00 00 00       	mov    $0x0,%eax
+    16e9:	eb ae                	jmp    1699 <phase_3+0x60>
+
+--- Jump to case 3: ---
+    16eb:	b8 00 00 00 00       	mov    $0x0,%eax
+    16f0:	eb ac                	jmp    169e <phase_3+0x65>
+
+
+--- Jump to case 4: ---
+    16f2:	b8 00 00 00 00       	mov    $0x0,%eax
+    16f7:	eb aa                	jmp    16a3 <phase_3+0x6a>
+
+
+
+--- Jump to case 5: ---
+    16f9:	b8 00 00 00 00       	mov    $0x0,%eax
+    16fe:	eb a8                	jmp    16a8 <phase_3+0x6f>
+
+
+
+--- Jump to case 6: ---
+    1700:	b8 00 00 00 00       	mov    $0x0,%eax
+    1705:	eb a6                	jmp    16ad <phase_3+0x74>
+
+
+
+--- Jump to case 7: ---
+    1707:	b8 00 00 00 00       	mov    $0x0,%eax
+    170c:	eb a4                	jmp    16b2 <phase_3+0x79>
+
+--- default if casse > 7 or something ---
+    170e:	e8 e7 04 00 00       	call   1bfa <explode_bomb>
+    1713:	b8 00 00 00 00       	mov    $0x0,%eax
+    1718:	eb 9d                	jmp    16b7 <phase_3+0x7e>
+    171a:	e8 01 fb ff ff       	call   1220 <__stack_chk_fail@plt>
+
+
+
+
+
+
+
+--- PHASE 4 Start ---
+
+
+
+
+
+000000000000171f <func4>:
+
+--- Sanity check ---
+    171f:	f3 0f 1e fa          	endbr641723
+    1723:	48 83 ec 08          	sub    $0x8,%rsp
+
+
+
+    1727:	89 d0                	mov    %edx,%eax
+    1729:	29 f0                	sub    %esi,%eax
+    172b:	89 c1                	mov    %eax,%ecx
+    172d:	c1 e9 1f             	shr    $0x1f,%ecx
+    1730:	01 c1                	add    %eax,%ecx
+    1732:	d1 f9                	sar    $1,%ecx
+    1734:	01 f1                	add    %esi,%ecx
+    1736:	39 f9                	cmp    %edi,%ecx
+    1738:	7f 0c                	jg     1746 <func4+0x27>
+    173a:	b8 00 00 00 00       	mov    $0x0,%eax
+    173f:	7c 11                	jl     1752 <func4+0x33>
+    1741:	48 83 c4 08          	add    $0x8,%rsp
+    1745:	c3                   	ret
+    1746:	8d 51 ff             	lea    -0x1(%rcx),%edx
+    1749:	e8 d1 ff ff ff       	call   171f <func4>
+    174e:	01 c0                	add    %eax,%eax
+    1750:	eb ef                	jmp    1741 <func4+0x22>
+    1752:	8d 71 01             	lea    0x1(%rcx),%esi
+    1755:	e8 c5 ff ff ff       	call   171f <func4>
+    175a:	8d 44 00 01          	lea    0x1(%rax,%rax,1),%eax
+    175e:	eb e1                	jmp    1741 <func4+0x22>
+
+0000000000001760 <phase_4>:
+
+---Initial stuff---
+    1760:	f3 0f 1e fa          	endbr64
+    1764:	48 83 ec 18          	sub    $0x18,%rsp
+    1768:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    176f:	00 00 
+    1771:	48 89 44 24 08       	mov    %rax,0x8(%rsp)
+    1776:	31 c0                	xor    %eax,%eax
+
+
+--- SScanf for inputs and check if inputs are equal to 2 ---
+    1778:	48 8d 4c 24 04       	lea    0x4(%rsp),%rcx
+    177d:	48 89 e2             	mov    %rsp,%rdx
+    1780:	48 8d 35 a8 1b 00 00 	lea    0x1ba8(%rip),%rsi        # 332f <array.3471+0x14f>
+    1787:	e8 34 fb ff ff       	call   12c0 <__isoc99_sscanf@plt>
+
+    178c:	83 f8 02             	cmp    $0x2,%eax
+    178f:	75 06                	jne    1797 <phase_4+0x37>
+    1791:	83 3c 24 0e          	cmpl   $0xe,(%rsp)
+    1795:	76 05                	jbe    179c <phase_4+0x3c>
+    1797:	e8 5e 04 00 00       	call   1bfa <explode_bomb>
+
+
+
+--- Calling func4 with arg3,2 and 1 ---
+    179c:	ba 0e 00 00 00       	mov    $0xe,%edx
+    17a1:	be 00 00 00 00       	mov    $0x0,%esi
+    17a6:	8b 3c 24             	mov    (%rsp),%edi
+    17a9:	e8 71 ff ff ff       	call   171f <func4>
+
+--- y should be 5 and return of func4 should be 5 ---
+    17ae:	83 f8 05             	cmp    $0x5,%eax
+    17b1:	75 07                	jne    17ba <phase_4+0x5a>
+    17b3:	83 7c 24 04 05       	cmpl   $0x5,0x4(%rsp)
+    17b8:	74 05                	je     17bf <phase_4+0x5f>
+    17ba:	e8 3b 04 00 00       	call   1bfa <explode_bomb>
+    17bf:	48 8b 44 24 08       	mov    0x8(%rsp),%rax
+
+
+
+    17c4:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+    17cb:	00 00 
+    17cd:	75 05                	jne    17d4 <phase_4+0x74>
+    17cf:	48 83 c4 18          	add    $0x18,%rsp
+    17d3:	c3                   	ret
+    17d4:	e8 47 fa ff ff       	call   1220 <__stack_chk_fail@plt>
+
